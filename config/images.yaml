@@ -1,0 +1,7 @@
+# Screenshots: the text column is 720 px wide (theme/assets/css/main.css).
+widths: [480, 720, 1080, 1440]
+sizes: '(min-width: 47rem) 45rem, 100vw'
+
+# No teaser pictures in this site's frontmatter
+frontmatter_keys: []
+og: false

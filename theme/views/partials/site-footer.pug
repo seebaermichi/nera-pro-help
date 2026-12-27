@@ -1,0 +1,11 @@
+footer.site-footer
+    .site-footer__inner
+        p.site-footer__docs
+            = `${t('docs_question')} `
+            +external-link(`https://nera.js.org${langPrefix}/docs/index.html`, t('docs_link'))
+        //- The imprint exists in German only.
+        - const legal = curLang === 'de' ? { privacy: 'datenschutz', terms: 'agb' } : { privacy: 'privacy', terms: 'terms' }
+        nav.site-footer__legal(aria-label=t('legal_label'))
+            +external-link('https://nera-pro.app/impressum', t('legal_notice'))
+            +external-link(`https://nera-pro.app/${legal.privacy}`, t('privacy'))
+            +external-link(`https://nera-pro.app/${legal.terms}`, t('terms'))

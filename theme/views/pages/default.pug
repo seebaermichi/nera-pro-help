@@ -1,0 +1,14 @@
+extends ../layouts/layout
+
+//- The one template of this site. The title comes from the frontmatter, so a
+//- guide's text starts with its first paragraph and uses ## for its headings.
+block content
+    .page(class=(isHome ? 'page--home' : null))
+        main#main.page__main(tabindex='-1')
+            if !isHome
+                p.eyebrow
+                    span.eyebrow__mark(aria-hidden='true') ~
+                    = t(`group_${path.split('/')[1]}`)
+            h1.page__title= meta.title
+            .prose !{ content }
+        include ../partials/task-nav

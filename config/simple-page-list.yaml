@@ -1,0 +1,15 @@
+# The guides of the navigation: one list per group and language, named
+# <language>_<folder>, sorted by the `order` in each guide's frontmatter.
+# The groups and their headings are in config/app.yaml.
+sortBy: order
+sortOrder: ascending
+
+page_paths:
+    - { path: /content, key: en_content }
+    - { path: /setup, key: en_setup }
+    - { path: /account, key: en_account }
+    - { path: /developers, key: en_developers }
+    - { path: /de/content, key: de_content }
+    - { path: /de/setup, key: de_setup }
+    - { path: /de/account, key: de_account }
+    - { path: /de/developers, key: de_developers }

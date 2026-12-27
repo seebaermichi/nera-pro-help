@@ -1,0 +1,21 @@
+# `nera build --check` fails on these instead of only warning
+rules:
+    link-broken: error
+    link-anchor: error
+    link-image: error
+    link-language: error
+    a11y-html-lang: error
+    a11y-title: error
+    a11y-h1: error
+    a11y-heading-skip: error
+    a11y-img-alt: error
+    a11y-link-name: error
+    a11y-main: error
+    a11y-skip-link: error
+    a11y-nav-name: error
+    a11y-duplicate-id: error
+    a11y-link-lang: error
+    privacy-third-party: error
+    privacy-insecure: error
+    legal-imprint-link: error
+    legal-privacy-link: error

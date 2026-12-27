@@ -1,0 +1,53 @@
+lang: en
+name: Nera Pro Help
+robots: index,follow
+
+# The deployed address, read by plugin-canonical-links and the own-host check
+# of `nera build --check`.
+origin: https://help.nera-pro.app
+
+# Canonical links name the home pages by their folder: / and /de/
+short_index_urls: true
+
+# Append ?v=<content hash> to local CSS, font and image URLs
+asset_hashing: true
+
+# The navigation: one group per folder in pages/ (and pages/de/), in this order.
+# Its heading is `group_<folder>` below, its guides come from
+# config/simple-page-list.yaml. A group without a guide is not shown.
+groups: [content, setup, account, developers]
+
+# Texts of the templates, by the page's language
+translations:
+    en:
+        site_name: Nera Pro Help
+        skip_link: Skip to content
+        language_label: Language
+        topics_label: All guides
+        group_content: Edit your site
+        group_setup: Set up a site
+        group_account: Team and account
+        group_developers: Building the site for a client?
+        legal_label: Legal
+        legal_notice: Legal notice
+        privacy: Privacy policy
+        terms: Terms
+        docs_question: Building or changing the site itself?
+        docs_link: Read the Nera documentation
+        new_tab_hint: (opens in new tab)
+    de:
+        site_name: Nera Pro Hilfe
+        skip_link: Zum Inhalt springen
+        language_label: Sprache
+        topics_label: Alle Anleitungen
+        group_content: Website bearbeiten
+        group_setup: Website einrichten
+        group_account: Team und Konto
+        group_developers: Sie bauen die Website für Kunden?
+        legal_label: Rechtliches
+        legal_notice: Impressum
+        privacy: Datenschutz
+        terms: AGB
+        docs_question: Sie bauen oder ändern die Website selbst?
+        docs_link: Zur Nera-Dokumentation
+        new_tab_hint: (öffnet in neuem Tab)

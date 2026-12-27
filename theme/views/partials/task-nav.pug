@@ -1,0 +1,17 @@
+//- Every guide of the page's language, grouped by task. The home page also shows
+//- what each guide is about.
+nav.task-nav(class=(isHome ? 'task-nav--home' : null), aria-label=t('topics_label'))
+    each group in app.groups
+        - const guides = (app.pageList && app.pageList[`${curLang}_${group}`]) || []
+        if guides.length
+            section.task-nav__group
+                h2.task-nav__title #{ t(`group_${group}`) }
+                ul.task-nav__list
+                    each guide in guides
+                        li.task-nav__item
+                            a.task-nav__link(
+                                href=guide.href,
+                                aria-current=(guide.href === meta.href ? 'page' : null)
+                            ) #{ guide.title }
+                            if isHome && guide.description
+                                p.task-nav__description #{ guide.description }

@@ -1,0 +1,44 @@
+{
+    "name": "nera-pro-help",
+    "version": "1.0.0",
+    "private": true,
+    "description": "The help for Nera Pro, in English and German, built with Nera",
+    "type": "module",
+    "scripts": {
+        "dev": "nera dev",
+        "build": "nera build",
+        "serve": "nera serve",
+        "validate": "nera validate",
+        "check": "nera build --check",
+        "lint": "nera-stan",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "prepare": "husky"
+    },
+    "author": "Michael Becker (https://github.com/seebaermichi)",
+    "license": "MIT",
+    "engines": {
+        "node": ">=22.12.0"
+    },
+    "dependencies": {
+        "@nera-static/nera": "^1.40.0",
+        "@nera-static/plugin-canonical-links": "^2.4.0",
+        "@nera-static/plugin-images": "^1.1.0",
+        "@nera-static/plugin-link-attributes": "^3.2.0",
+        "@nera-static/plugin-simple-page-list": "^3.0.0"
+    },
+    "devDependencies": {
+        "@nera-static/stan": "^1.5.0",
+        "@nera-static/test-utils": "^1.4.1",
+        "husky": "^9.1.7",
+        "vitest": "^5.1.2"
+    },
+    "overrides": {
+        "js-beautify": {
+            "glob": "^14.0.2",
+            "editorconfig": {
+                "minimatch": "^11.0.1"
+            }
+        }
+    }
+}

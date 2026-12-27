@@ -1,0 +1,20 @@
+header.site-header
+    .site-header__inner
+        a.site-header__brand(href=`${langPrefix}/index.html`)
+            svg.site-header__mark(viewBox='0 0 32 32', aria-hidden='true')
+                rect(x='7', y='4', width='8', height='12')
+                rect(x='15', y='16', width='10', height='12')
+            = t('site_name')
+        //- A guide and its translation have the same file name, so the switch
+        //- leads to the same guide.
+        nav.language-switch(aria-label=t('language_label'))
+            ul.language-switch__list
+                each language in [{ code: 'en', name: 'English' }, { code: 'de', name: 'Deutsch' }]
+                    - const prefix = language.code === app.lang ? '' : `/${language.code}`
+                    li
+                        a.language-switch__link(
+                            href=`${prefix}${path}`,
+                            lang=language.code,
+                            hreflang=language.code,
+                            aria-current=(language.code === curLang ? 'true' : null)
+                        ) #{ language.name }

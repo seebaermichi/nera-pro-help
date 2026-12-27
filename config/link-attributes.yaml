@@ -1,0 +1,8 @@
+# Links to other sites open in a new tab. The hint is read out by screen
+# readers; config/app.yaml has the same texts for the links in the templates.
+attributes:
+    - target="_blank"
+    - rel="noopener noreferrer"
+new_tab_hint:
+    en: (opens in new tab)
+    de: (öffnet in neuem Tab)

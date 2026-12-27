@@ -1,0 +1,6 @@
+//- A link to another site. It opens in a new tab and says so to screen readers,
+//- as plugin-link-attributes does for the links in a guide's text.
+mixin external-link(href, text)
+    a(href=href, target='_blank', rel='noopener noreferrer')&attributes(attributes)
+        = text
+        span.visually-hidden #{ ` ${t('new_tab_hint')}` }

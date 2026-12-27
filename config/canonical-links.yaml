@@ -1,0 +1,4 @@
+# A guide and its translation carry the same `slug` in their frontmatter.
+page_identifier: slug
+
+available_languages: [en, de]

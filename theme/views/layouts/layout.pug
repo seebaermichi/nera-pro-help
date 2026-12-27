@@ -1,0 +1,27 @@
+//- `curLang`, `langPrefix` and `path` (the page's address without its language)
+//- are shared by every partial and block: Pug inlines them into one scope.
+- const curLang = meta.lang || app.lang
+- const langPrefix = curLang === app.lang ? '' : `/${curLang}`
+- const path = meta.href.slice(langPrefix.length)
+- const isHome = path === '/index.html'
+include ../partials/external-link
+<!DOCTYPE html>
+html(lang=curLang)
+    head
+        meta(charset='UTF-8')
+        meta(name='viewport', content='width=device-width, initial-scale=1.0')
+        title= isHome ? t('site_name') : `${meta.title} | ${t('site_name')}`
+        meta(name='description', content=meta.description)
+        meta(name='robots', content=(meta.robots || app.robots))
+        meta(name='color-scheme', content='light dark')
+        include /vendor/plugin-canonical-links/index
+        link(rel='icon', href='/favicon.ico', sizes='32x32')
+        link(rel='icon', type='image/svg+xml', href='/favicon.svg')
+        link(rel='apple-touch-icon', href='/apple-touch-icon.png')
+        link(rel='stylesheet', href='/css/main.css')
+
+    body
+        a.skip-link(href='#main') #{ t('skip_link') }
+        include ../partials/site-header
+        block content
+        include ../partials/site-footer

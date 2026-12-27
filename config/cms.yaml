@@ -1,0 +1,13 @@
+# Read by Nera Pro only; Nera ignores this file. It names the fields of a guide
+# in the editor: https://nera.js.org/docs/cms-yaml.html
+version: 1
+
+page_types:
+    pages/default.pug:
+        label: Guide
+        folder: content
+        fields:
+            title: { label: Title, help: "The task, as the reader would say it, e.g. Create a new page" }
+            description: { label: Summary, help: One sentence for the home page and search results }
+            order: { label: Position in its group, type: number, help: "1 comes first. Steps of ten leave room: 10, 20, 30" }
+            slug: { label: Slug, help: "The same in English and German, and unlike any other guide" }
