@@ -19,7 +19,11 @@ const ORIGIN = 'https://help.nera-pro.app'
 const LANGUAGES = ['en', 'de']
 
 // The addresses Nera Pro and its landing page link to: never rename these pages.
-const LINKED_FROM_NERA_PRO = ['index.html', 'de/index.html']
+const LINKED_FROM_NERA_PRO = [
+    'index.html',
+    'content/edit-and-publish.html',
+    'content/create-a-page.html',
+].flatMap((page) => [page, `de/${page}`])
 
 // Builds a copy of the site, so the tests never touch the working copy. With
 // `files`, these are its only pages, so a new real guide never breaks a test.
