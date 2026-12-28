@@ -99,7 +99,7 @@ A site is marked **Read-only** under **Your sites**, and when you open it, it sa
 The websites that have been in Nera Pro the longest stay as they are, as many as your plan includes. The newer ones become read-only:
 
 - **What still works:** the website stays online, and your visitors don't notice anything. In Nera Pro you can still look at the list of pages, the earlier versions of a page and the files under **Media**.
-- **What doesn't work:** you can't change or create pages there, publish, upload files or bring back an earlier version.
+- **What doesn't work:** you can't change or create pages there, publish, upload or delete files, or bring back an earlier version.
 
 To be able to work on it again, choose a plan that includes all of your websites. The message names one that is big enough. As soon as you have it, the site can be edited again, without any further steps.
 

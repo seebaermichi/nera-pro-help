@@ -99,7 +99,7 @@ Unter **Your sites** (Ihre Webseiten) steht bei einer Webseite **Read-only** (Nu
 Die Webseiten, die schon am längsten in Nera Pro sind, bleiben, wie sie sind, und zwar so viele, wie Ihr Tarif enthält. Die neueren können Sie nur noch ansehen:
 
 - **Was weiterhin geht:** Die Webseite bleibt online, und Ihre Besucher:innen merken nichts davon. In Nera Pro sehen Sie weiterhin die Liste der Seiten, die früheren Versionen einer Seite und die Dateien unter **Media** (Medien).
-- **Was nicht geht:** Sie können dort keine Seiten ändern oder anlegen, nichts veröffentlichen, keine Dateien hochladen und keine frühere Version zurückholen.
+- **Was nicht geht:** Sie können dort keine Seiten ändern oder anlegen, nichts veröffentlichen, keine Dateien hochladen oder löschen und keine frühere Version zurückholen.
 
 Damit Sie wieder daran arbeiten können, wählen Sie einen Tarif, der alle Ihre Webseiten enthält. Die Meldung nennt einen, der groß genug ist. Sobald Sie ihn haben, lässt sich die Webseite wieder bearbeiten, ohne dass Sie noch etwas tun müssen.
 
