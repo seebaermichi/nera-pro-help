@@ -1,7 +1,7 @@
 ---
 layout: pages/default.pug
 title: Bilder und Dateien
-description: Ein Foto in eine Seite einfügen, ein PDF verlinken und ersetzen oder löschen, was Sie nicht mehr brauchen.
+description: Ein Foto in eine Seite einfügen, ein PDF verlinken, Dateien ersetzen oder löschen und sehen, wie viel Speicherplatz noch frei ist.
 lang: de
 slug: images-and-files
 order: 30
@@ -20,7 +20,7 @@ Fotos laden Sie direkt beim Schreiben hoch. PDFs und alles, was schon auf Ihrer 
 
 ![Das Fenster „Insert image“: oben die Bildbeschreibung „Sunflowers in a flower bed“, darunter die zwei Bilder der Website und unten das Hochladen mit der Schaltfläche „Upload“](/images/insert-image.png)
 
-**Save as** (Speichern unter) bestimmt, wie das Bild auf Ihrer Website heißt. Sie können es so lassen. Liegen die Bilder Ihrer Website in einem Ordner wie im Bild, ergänzen Sie den Ordner: `theme/assets/images/beans.jpg`. Der Teil davor ist je nach Website verschieden, ändern Sie ihn nicht.
+**Save as** (Speichern unter) bestimmt, wo das Bild liegt und wie es heißt. Nera Pro füllt das Feld aus, sobald Sie eine Datei wählen: zuerst der Ordner, in dem die meisten Bilder Ihrer Website liegen, dann der Name der Datei, mit Bindestrichen statt Leerzeichen. Im Bild ist das `theme/assets/images/beans.jpg`. Sie können es so lassen. Möchten Sie einen anderen Namen, ändern Sie nur den Teil nach dem letzten Schrägstrich.
 
 ## Bilder in den Seiteneinstellungen
 
@@ -35,7 +35,7 @@ Manche Seiten haben ein eigenes Bild, ein Blogbeitrag zum Beispiel das **Cover i
 ## Ein PDF verlinken
 
 1. Wählen Sie unter **Your sites** (Ihre Websites) bei Ihrer Website **Edit pages** (Seiten bearbeiten) und klicken Sie dann auf **Media**.
-2. Wählen Sie das PDF unter **Upload a file** (Datei hochladen) aus. Enthält der Name Leerzeichen, ersetzen Sie sie unter **Save as** durch Bindestriche, sonst funktioniert der Link nicht. Klicken Sie dann auf **Upload**.
+2. Wählen Sie das PDF unter **Upload a file** (Datei hochladen) aus. **Save as** füllt sich von selbst aus, mit Bindestrichen statt Leerzeichen. Sollen Ihre PDFs in einem eigenen Ordner liegen, ergänzen Sie ihn vor dem Namen, zum Beispiel `theme/assets/files/planting-plan.pdf`. Klicken Sie dann auf **Upload**.
 3. Suchen Sie es in der Liste und klicken Sie auf die erste Schaltfläche daneben, das Klemmbrett. Damit kopieren Sie die Adresse, zum Beispiel `/files/planting-plan.pdf`.
 4. Öffnen Sie Ihre Seite und schreiben Sie den Link in den Text: `[Pflanzplan](/files/planting-plan.pdf)`. Besucher sehen die Wörter in den eckigen Klammern.
 5. Klicken Sie auf **Publish**.
@@ -49,6 +49,16 @@ Manche Websites haben in den Seiteneinstellungen ein Feld für Dokumente mit der
 - **Die zwei Pfeile** ersetzen eine Datei. Die neue übernimmt den Namen der alten, deshalb zeigt jede Seite, die sie verwendet, die neue.
 - **Der Papierkorb** löscht eine Datei. Nera Pro sucht vorher die Seiten, die sie verwenden, und listet sie auf. Gibt es welche, ändern Sie zuerst diese Seiten, sonst fehlt dort etwas.
 - **Die falsche gelöscht?** Klicken Sie in der Meldung, die dann erscheint, auf **Undo** (Rückgängig). Später finden Sie die Datei am Ende der Liste unter **Recently deleted files** (Zuletzt gelöschte Dateien).
+
+## Der Speicherplatz Ihres Teams
+
+Oben unter **Media** steht **Storage of** (Speicherplatz von) mit dem Namen Ihres Teams. Darunter sehen Sie, wie viel Platz Ihre Dateien brauchen und wie viel Ihr Tarif enthält. Alle Websites, die Ihr Team bearbeiten kann, teilen sich diesen Platz. Die Zahl kann also höher sein als die Summe der Dateien dieser einen Website. Der Text Ihrer Seiten zählt nicht mit.
+
+- **Kurz vor der Grenze:** Ab 80 Prozent steht dort **Your team is close to its plan's storage limit** (Ihr Team hat die Grenze seines Tarifs fast erreicht). Hochladen können Sie weiterhin.
+- **Eine Datei passt vielleicht nicht mehr:** Nera Pro warnt Sie, bevor es die Datei überträgt. Bei einem Foto lohnt sich **Upload anyway** (Trotzdem hochladen), denn Fotos werden vor dem Speichern verkleinert. Ein PDF bleibt so groß, wie es ist. Passt die Datei nicht, steht dort **not uploaded** (nicht hochgeladen), und auf Ihrer Website ändert sich nichts.
+- **Über der Grenze:** Das kann zum Beispiel nach dem Wechsel in einen kleineren Tarif vorkommen. Es wird nichts gelöscht, Ihre Website bleibt online, und Sie können weiter Texte bearbeiten und veröffentlichen. Nur was mehr Platz braucht, lässt sich nicht mehr hochladen.
+
+**So schaffen Sie Platz:** Wählen Sie unter **Sort by** (Sortieren nach) **Largest first** (Größte zuerst) und löschen Sie, was Sie nicht mehr brauchen. Jede Ihrer Websites hat ihre eigene Liste. Brauchen Sie alle Dateien, kann ein Inhaber (Owner) des Teams einen größeren Tarif wählen. Inhaber finden den Link **Plans and billing** (Tarife und Abrechnung) oben unter **Media**, neben **Storage of**.
 
 ## Gut zu wissen
 

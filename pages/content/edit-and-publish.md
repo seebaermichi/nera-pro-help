@@ -29,7 +29,7 @@ On a phone, **Text**, **Settings** and **Preview** are three tabs, and **Publish
 
 ## Publish it
 
-Press **Publish**. Nera Pro first checks the whole site, then saves your change and has the site built again. A box above the text shows how far it is. If you do not see it, scroll to the top.
+Press **Publish**. Nera Pro first checks the whole site, then saves your change and has the site built again. Once your change is saved, the page moves by itself to a box above the text, which shows how far it is.
 
 ![The box after publishing, headed "Your change is live", with four steps ticked: checked, committed, built and live](/images/edit-page-live.png)
 

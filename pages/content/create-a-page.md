@@ -27,7 +27,9 @@ There is a shorter way: the plus sign next to a folder in the page list opens th
 
 ## Fill it in
 
-The editor opens with an empty text and the title you chose. Under **Page settings** are the fields that the other pages in the folder have. They are empty, so fill in what your page needs.
+The editor opens with an empty text and the title you chose. Under **Page settings** are the fields that pages of this kind have on your site. Nera Pro knows them from your other pages and from a file named `cms.yaml`, in which the person who built your site can add, name and explain fields.
+
+Most fields are empty, so fill in what your page needs. **Some may already be filled in:** `cms.yaml` can also give a field a value that every new page starts with. A switch may already be on, for example, or an author already entered. Keep such a value, or change it for this page.
 
 ![The editor with a new page, already filled in: the text on the left, the title and the description under "Page settings" on the right](/images/new-page-editor.png)
 

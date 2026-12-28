@@ -29,7 +29,7 @@ Auf dem Handy sind **Text**, **Settings** (Einstellungen) und **Preview** drei R
 
 ## Die Seite veröffentlichen
 
-Klicken Sie auf **Publish** (Veröffentlichen). Nera Pro prüft zuerst die ganze Website, speichert dann Ihre Änderung und lässt die Website neu bauen. Ein Kasten über dem Text zeigt, wie weit es ist. Wenn Sie ihn nicht sehen, scrollen Sie nach oben.
+Klicken Sie auf **Publish** (Veröffentlichen). Nera Pro prüft zuerst die ganze Website, speichert dann Ihre Änderung und lässt die Website neu bauen. Sobald Ihre Änderung gespeichert ist, springt die Seite von selbst zu einem Kasten über dem Text. Er zeigt, wie weit es ist.
 
 ![Der Kasten nach dem Veröffentlichen mit der Überschrift „Your change is live“ und vier abgehakten Schritten: checked, committed, built und live](/images/edit-page-live.png)
 

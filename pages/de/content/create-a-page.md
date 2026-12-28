@@ -27,7 +27,9 @@ Es geht auch kürzer: Das Pluszeichen neben einem Ordner in der Seitenliste öff
 
 ## Die Seite ausfüllen
 
-Der Editor öffnet sich mit leerem Text und Ihrem Titel. Unter **Page settings** (Seiteneinstellungen) stehen die Felder, die auch die anderen Seiten in diesem Ordner haben. Sie sind leer. Füllen Sie aus, was Ihre Seite braucht.
+Der Editor öffnet sich mit leerem Text und Ihrem Titel. Unter **Page settings** (Seiteneinstellungen) stehen die Felder, die Seiten dieser Art auf Ihrer Website haben. Nera Pro kennt sie von Ihren anderen Seiten und aus einer Datei namens `cms.yaml`. Darin kann die Person, die Ihre Website gebaut hat, Felder ergänzen, benennen und erklären.
+
+Die meisten Felder sind leer. Füllen Sie aus, was Ihre Seite braucht. **Manche sind vielleicht schon ausgefüllt:** In `cms.yaml` kann für ein Feld auch ein Wert stehen, mit dem jede neue Seite beginnt. Dann ist zum Beispiel ein Schalter schon an oder ein Autor schon eingetragen. Lassen Sie den Wert stehen, oder ändern Sie ihn für diese Seite.
 
 ![Der Editor mit einer neuen, schon ausgefüllten Seite: links der Text, rechts unter „Page settings“ der Titel und die Beschreibung](/images/new-page-editor.png)
 

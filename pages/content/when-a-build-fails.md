@@ -14,11 +14,11 @@ Your website keeps running, whatever the message says: visitors go on seeing the
 | **Nothing was published** | No, it is only in the editor | No |
 | **The publish could not be completed** | Not certain | Not certain |
 | **Your change is saved, but the build failed** | Yes | Not yet |
-| **Your change is saved** | Yes | It depends on your site |
+| **Your change is saved** | Yes | Not always, the box says why |
 
 <h2 id="nothing-was-published">Nothing was published</h2>
 
-![A red box with the heading "Nothing was published — this site does not build." It says that a problem in another file blocks the change too, and that the edit is still there](/images/nothing-published.png)
+![A red box with the heading "Nothing was published — this site does not build." It says that a problem in another file blocks the change too, and that the edit is still there. A link to this help is at the end](/images/nothing-published.png)
 
 Nera Pro checks the whole site before it saves anything. It found a problem, so it stopped. Your text is still in the editor, but only there: **do not close the page yet.**
 
@@ -40,13 +40,13 @@ If the box says **The publish could not be completed**, the connection to GitHub
 
 ## Your change is saved, but the build failed
 
-![The box after publishing, headed "Your change is saved, but the build failed": the steps checked and committed are ticked, "build failed" is red and says that the build job failed at "Render site", and live is empty](/images/build-failed.png)
+![The box after publishing, headed "Your change is saved, but the build failed": the steps checked and committed are ticked, "build failed" is red and says that the build job failed at "Render site", and live is empty. Below them is a link to this help](/images/build-failed.png)
 
 Your change is safe, and you do not have to type it again. Only the last part did not work: putting your website together. You also see this under **Your sites**, where your site says **Build failed**.
 
 **Read the line under "build failed" first.**
 
-- **The build was cancelled.** This happens when several changes follow each other quickly, for example an upload right after you published. The newer build replaces yours and contains your change. Wait two minutes and look under **Your sites**: when it says **Published**, everything is online.
+- **The build was cancelled.** Someone stopped the build, or a newer one is just taking over. Wait a minute: if a newer build takes over, the red disappears and the heading changes to **Your change is saved**. If the message stays, pass it on as described in the next point.
 - **Anything else,** such as **The build job failed at "Render site"**, is rarely about your text, because Nera Pro checked that before. The cause is usually in the technical part of the site. Pass it on:
   1. Copy the line under **build failed**.
   2. Copy the address of the link **View the run on GitHub**.
@@ -60,6 +60,7 @@ Once the cause is fixed, the website is built again and your change goes online 
 
 Sometimes the heading says only this, and the last step, **live**, stays empty. Nothing went wrong. The sentence below the steps gives the reason:
 
+- **A newer build includes your change.** The third step then says **replaced**. This happens when several changes follow each other quickly, for example an upload right after you published. Wait two minutes and look under **Your sites**: when it says **Published**, everything is online.
 - **The site is not published yet.** Nera Pro has saved your change, but there is no website for visitors so far.
 - **Another platform hosts the site.** It builds your website itself and does not tell Nera Pro when it is done. Look at your website after a few minutes.
 - **Nothing has reported a build.** Look at your website after a few minutes. If your change is not there, ask the person who built your site.

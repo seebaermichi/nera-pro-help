@@ -112,6 +112,19 @@ describe('the help site', () => {
         expect(new Set(slugs).size).toBe(slugs.length)
     })
 
+    it('gives both languages of a page the same sections and pictures, each with an alt text', () => {
+        const outline = (file) => {
+            const page = $(readPublic(site, file))
+            return page('main').find('h2, h3, img').get().map((el) =>
+                el.tagName === 'img' ? [withoutQuery(page(el).attr('src')), Boolean(page(el).attr('alt'))] : el.tagName)
+        }
+        for (const file of english.map((source) => source.replace(/\.md$/, '.html'))) {
+            const own = outline(file)
+            expect(outline(`de/${file}`), file).toEqual(own)
+            expect(own.filter((entry) => Array.isArray(entry) && !entry[1]), file).toEqual([])
+        }
+    })
+
     it('keeps the addresses Nera Pro links to', () => {
         expect(built.map(({ file }) => file)).toEqual(expect.arrayContaining(LINKED_FROM_NERA_PRO))
     })
