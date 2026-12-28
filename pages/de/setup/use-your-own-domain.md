@@ -4,14 +4,14 @@ title: Eine eigene Domain verwenden
 description: Wie Sie Ihre Webseite unter einer Adresse wie www.example.com zeigen und die Einträge setzen, die Ihre Domain dafür braucht.
 lang: de
 slug: use-your-own-domain
-order: 30
+order: 40
 ---
 
 Ihre Webseite ist online, aber ihre Adresse lautet ungefähr `your-github-name.github.io/our-garden`. Das kann sich kaum jemand merken, und auf einer Visitenkarte sieht es auch nicht gut aus. Mit einer eigenen Domain, zum Beispiel `www.example.com`, ist das ganz anders.
 
 Dafür sind zwei Einstellungen nötig: eine in Nera Pro und eine bei Ihrem **Domain-Anbieter**, also der Firma, bei der Sie die Domain registriert haben. Sie brauchen die Zugangsdaten für beide. Kaufen können Sie eine Domain in Nera Pro nicht.
 
-Diese Anleitung gilt für eine Webseite, die Nera Pro auf **GitHub Pages** veröffentlicht hat. Für die anderen gibt es [Wenn Ihre Webseite bei Netlify ist](#netlify) und [Wenn Ihre Webseite auf einer anderen Plattform ist](#another-platform).
+Diese Anleitung gilt für eine Webseite, die Nera Pro auf **GitHub Pages** veröffentlicht hat. Für die anderen gibt es [Wenn Ihre Webseite bei Netlify ist](#netlify) und [Wenn Ihre Webseite auf einer anderen Plattform ist](#another-platform). Steht bei Ihrer Webseite **Not online yet** (noch nicht online), [veröffentlichen Sie sie](/de/setup/publish-your-site.html) zuerst.
 
 **Gut zu wissen, bevor Sie anfangen:** Sobald Sie die Domain eintragen, führt die alte Adresse zur neuen. Bis auch Ihr Domain-Anbieter den neuen Eintrag hat, kann niemand die Webseite öffnen. Halten Sie deshalb am besten beide Zugänge bereit und nehmen Sie die zwei Einstellungen direkt nacheinander vor.
 

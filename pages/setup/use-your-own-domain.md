@@ -4,14 +4,14 @@ title: Use your own domain
 description: How to show your website at an address like www.example.com, and set the records your domain needs for it.
 lang: en
 slug: use-your-own-domain
-order: 30
+order: 40
 ---
 
 Your website is online, but its address is something like `your-github-name.github.io/our-garden`. That is hard to remember and doesn't look good on a business card. With a domain of your own, such as `www.example.com`, it looks quite different.
 
 It takes two settings for this: one in Nera Pro and one at your **domain provider**, which is the company where you registered the domain. You need the sign-in for both. You can't buy a domain in Nera Pro itself.
 
-This guide is for a site that Nera Pro has published on **GitHub Pages**. For the others, there is [If your site is on Netlify](#netlify) and [If your site is on another platform](#another-platform).
+This guide is for a site that Nera Pro has published on **GitHub Pages**. For the others, there is [If your site is on Netlify](#netlify) and [If your site is on another platform](#another-platform). If your site says **Not online yet**, [publish it](/setup/publish-your-site.html) first.
 
 **Good to know before you start:** as soon as you enter the domain, the old address leads to the new one. Until your domain provider has the new record too, nobody can open the website. So it is best to have both sign-ins ready and to do the two settings right after each other.
 

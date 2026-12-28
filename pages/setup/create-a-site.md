@@ -75,7 +75,7 @@ With **Only create the repository**, Nera Pro creates the repository with all it
 
 The other steps are the same. At the end, the heading says **Your site is ready to edit**, and under **Your sites** your site says **Not online yet**.
 
-When you are ready, click on **Edit pages** on your site and then on **Publish this site** at the top. There you find the ways to publish it: GitHub Pages, or another platform for a commercial website.
+When you are ready, click on **Edit pages** on your site and then on **Publish this site** at the top. There you choose between GitHub Pages, Netlify and another platform. Which one suits you, and how it works, is described in [Publish your site](/setup/publish-your-site.html).
 
 ## If it stops
 

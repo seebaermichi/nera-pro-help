@@ -28,6 +28,7 @@ const LINKED_FROM_NERA_PRO = [
     'content/undo-a-change.html',
     'content/translate-a-page.html',
     'setup/create-a-site.html',
+    'setup/publish-your-site.html',
     'setup/connect-a-site.html',
     'setup/use-your-own-domain.html',
 ].flatMap((page) => [page, `de/${page}`])

@@ -4,7 +4,7 @@ title: Connect an existing site
 description: How to give Nera Pro access to a website that is already on GitHub or GitLab, and replace a GitLab token that has expired.
 lang: en
 slug: connect-a-site
-order: 20
+order: 30
 ---
 
 You already have a website built with [Nera](https://nera.js.org), and its files are on GitHub or GitLab? Then you don't have to start again. You connect the website once, and from then on you can edit it in Nera Pro. Connecting changes nothing on the website or in its files.

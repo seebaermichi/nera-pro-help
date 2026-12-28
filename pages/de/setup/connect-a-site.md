@@ -4,7 +4,7 @@ title: Eine vorhandene Webseite verbinden
 description: Wie Sie Nera Pro Zugriff auf eine Webseite geben, die schon auf GitHub oder GitLab liegt, und ein abgelaufenes GitLab-Token ersetzen.
 lang: de
 slug: connect-a-site
-order: 20
+order: 30
 ---
 
 Sie haben schon eine Webseite, die mit [Nera](https://nera.js.org/de/index.html) gebaut ist, und ihre Dateien liegen auf GitHub oder GitLab? Dann müssen Sie nicht von vorn anfangen. Sie verbinden die Webseite einmal, und von da an können Sie sie in Nera Pro bearbeiten. Das Verbinden ändert nichts an der Webseite und nichts an ihren Dateien.
