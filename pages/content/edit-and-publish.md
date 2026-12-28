@@ -18,7 +18,7 @@ You change a page in the editor, and one button puts it online. On a small site 
 
 ![The editor with the page "About": the text on the left, the page settings on the right, and "Unsaved changes" next to the Publish button at the top](/images/edit-page-editor.png)
 
-- **The text** is in the large box. A line that starts with `##` is a heading, and a line that starts with `-` is an entry of a list. The buttons above the text write these signs for you, for headings, bold, italic, links, lists and images.
+- **The text** is in the large box. A line that starts with `##` is a heading, and a line that starts with `-` is an entry of a list. The buttons above the text write these signs for you, for headings, bold, italic, links, lists and [images](/content/images-and-files.html).
 - **Page settings** next to the text, or below it on a narrow screen, hold everything else, such as the title and the description for search engines. Which settings there are depends on your site.
 
 As soon as something is different, **Unsaved changes** appears at the top.
@@ -42,10 +42,12 @@ Press **Publish**. Nera Pro first checks the whole site, then saves your change 
 
 While this runs, the box is headed **Your change is on its way**. When it says **Your change is live**, open the page on your website. If you still see the old text there, reload the page.
 
+If the box says something else in the end, such as **Your change is saved** or **the build failed**, read [When a build fails](/content/when-a-build-fails.html).
+
 You do not have to wait. Once your change is saved, you can close the page or edit the next one.
 
 ## Good to know
 
 - **There is no saving without publishing.** If you leave a page with unsaved changes, Nera Pro asks **Leave without publishing?** Choose **Keep editing** to stay. **Discard and leave** throws your changes away.
-- **If the check finds a problem,** nothing is published. Nera Pro tells you what is wrong, and your text stays in the editor.
+- **If the check finds a problem,** nothing is published. Nera Pro tells you what is wrong, and your text stays in the editor. [When a build fails](/content/when-a-build-fails.html) says what to do then.
 - **Where is my website?** Its address is at the top of the page list, under the name of the site.

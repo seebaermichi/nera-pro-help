@@ -18,7 +18,7 @@ Sie ändern eine Seite im Editor, und ein Klick stellt sie online. Bei einer kle
 
 ![Der Editor mit der Seite „About“: links der Text, rechts die Seiteneinstellungen, oben neben der Schaltfläche „Publish“ der Hinweis „Unsaved changes“](/images/edit-page-editor.png)
 
-- **Der Text** steht im großen Feld. Eine Zeile, die mit `##` beginnt, ist eine Überschrift, eine Zeile mit `-` am Anfang ein Eintrag einer Liste. Die Schaltflächen über dem Text schreiben diese Zeichen für Sie: für Überschriften, Fett, Kursiv, Links, Listen und Bilder.
+- **Der Text** steht im großen Feld. Eine Zeile, die mit `##` beginnt, ist eine Überschrift, eine Zeile mit `-` am Anfang ein Eintrag einer Liste. Die Schaltflächen über dem Text schreiben diese Zeichen für Sie: für Überschriften, Fett, Kursiv, Links, Listen und [Bilder](/de/content/images-and-files.html).
 - **Page settings** (Seiteneinstellungen) neben dem Text, auf schmalen Bildschirmen darunter, enthalten alles andere, zum Beispiel den Titel und die Beschreibung für Suchmaschinen. Welche Einstellungen es gibt, hängt von Ihrer Website ab.
 
 Sobald etwas anders ist als vorher, erscheint oben **Unsaved changes** (nicht gespeicherte Änderungen).
@@ -42,10 +42,12 @@ Klicken Sie auf **Publish** (Veröffentlichen). Nera Pro prüft zuerst die ganze
 
 Solange das läuft, trägt der Kasten die Überschrift **Your change is on its way** (Ihre Änderung ist unterwegs). Steht dort **Your change is live** (Ihre Änderung ist online), öffnen Sie die Seite auf Ihrer Website. Sehen Sie dort noch den alten Text, laden Sie die Seite neu.
 
+Steht am Ende etwas anderes im Kasten, zum Beispiel **Your change is saved** oder **the build failed**, lesen Sie [Wenn etwas beim Veröffentlichen schiefgeht](/de/content/when-a-build-fails.html).
+
 Sie müssen nicht warten. Sobald Ihre Änderung gespeichert ist, können Sie die Seite schließen oder die nächste bearbeiten.
 
 ## Gut zu wissen
 
 - **Speichern ohne zu veröffentlichen gibt es nicht.** Verlassen Sie eine Seite mit nicht gespeicherten Änderungen, fragt Nera Pro **Leave without publishing?** (Verlassen, ohne zu veröffentlichen?). Mit **Keep editing** (Weiter bearbeiten) bleiben Sie auf der Seite. **Discard and leave** (Verwerfen und verlassen) löscht Ihre Änderungen.
-- **Findet die Prüfung ein Problem,** wird nichts veröffentlicht. Nera Pro sagt Ihnen, was nicht stimmt, und Ihr Text bleibt im Editor stehen.
+- **Findet die Prüfung ein Problem,** wird nichts veröffentlicht. Nera Pro sagt Ihnen, was nicht stimmt, und Ihr Text bleibt im Editor stehen. Was Sie dann tun, steht in [Wenn etwas beim Veröffentlichen schiefgeht](/de/content/when-a-build-fails.html).
 - **Wo ist meine Website?** Die Adresse steht oben auf der Seite mit der Seitenliste, unter dem Namen der Website.
