@@ -32,7 +32,7 @@ GitHub Pages is not for online shops or other commercial services. That is why *
 - **Title** is the name of your website and appears at the top of every page. Choose it with care: the editor cannot change it later, only the file `config/app.yaml` in your repository can.
 - **Repository name** follows from the title and becomes part of the address. Letters, digits, dots, hyphens and underscores are allowed, but no spaces.
 
-Below the fields you see the address your site will have, for example `your-github-name.github.io/our-garden`. You can add a domain of your own later.
+Below the fields you see the address your site will have, for example `your-github-name.github.io/our-garden`. You can [use your own domain](/setup/use-your-own-domain.html) later.
 
 Press **Next**.
 
