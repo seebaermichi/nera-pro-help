@@ -1,53 +1,58 @@
 ---
 layout: pages/default.pug
 title: Edit a page and publish it
-description: Change the text of a page, check it in the preview and put it online.
+description: How to change the text of a page, look at it in the preview and put it online.
 lang: en
 slug: edit-and-publish
 order: 10
 ---
 
-You change a page in the editor, and one button puts it online. On a small site that takes about a minute.
+You only want to correct the opening hours or add a sentence. In Nera Pro you open the page, change the text and put it online with one click. On a small site this takes about a minute.
+
+And you can't break anything by trying it out: as long as you don't click on **Publish**, visitors see nothing of what you write.
 
 ## Open the page
 
-1. Under **Your sites**, choose **Edit pages** on your site.
-2. Pick the page from the list. If the list is long, type a word into the search field above it: it looks through titles, file names and the text of the pages.
+1. Under **Your sites**, click on **Edit pages** on your site.
+2. Choose the page from the list. If the list is long, type a word into the search field above it. Nera Pro then searches not only the titles and file names, but also the text of the pages.
 
 ## Change it
 
 ![The editor with the page "About": the text on the left, the page settings on the right, and "Unsaved changes" next to the Publish button at the top](/images/edit-page-editor.png)
 
-- **The text** is in the large box. A line that starts with `##` is a heading, and a line that starts with `-` is an entry of a list. The buttons above the text write these signs for you, for headings, bold, italic, links, lists and [images](/content/images-and-files.html).
-- **Page settings** next to the text, or below it on a narrow screen, hold everything else, such as the title and the description for search engines. Which settings there are depends on your site.
+The editor consists of two parts:
 
-As soon as something is different, **Unsaved changes** appears at the top.
+- **The text** is in the large box. A few signs in it take care of the formatting: a line that starts with `##` becomes a heading, and a line that starts with `-` becomes an entry of a list. You don't have to remember them, because the buttons above the text write them for you. There are buttons for headings, bold, italic, links, lists and [images](/content/images-and-files.html).
+- **Page settings** contain everything else, for example the title and the description for search engines. You find them next to the text, or below it on a narrow screen. Which settings there are depends on how your site was built.
 
-**Preview** shows the text with its headings and lists, but in a plain look: the fonts and colours, the header and the menu of your site are not part of it. **Write** takes you back to the text.
+As soon as you have changed something, **Unsaved changes** appears at the top.
 
-On a phone, **Text**, **Settings** and **Preview** are three tabs, and **Publish** is at the bottom of the screen.
+If you want to see what your text looks like with its headings and lists, click on **Preview**. The preview is deliberately plain: it doesn't show the fonts and colours, the header or the menu of your site. With **Write** you get back to the text.
+
+On a phone there is not enough room for everything side by side. That is why **Text**, **Settings** and **Preview** are three tabs there, and **Publish** is at the bottom of the screen.
 
 ## Publish it
 
-Press **Publish**. Nera Pro first checks the whole site, then saves your change and has the site built again. Once your change is saved, the page moves by itself to a box above the text, which shows how far it is.
+Now click on **Publish**. Nera Pro first checks the whole site, then saves your change and has the site built again. As soon as your change is saved, the page jumps to a box above the text. There you can follow how far it is:
 
 ![The box after publishing, headed "Your change is live", with four steps ticked: checked, committed, built and live](/images/edit-page-live.png)
 
 | Step | What it means |
 |---|---|
-| **checked** | Nera Pro found no problem that would stop the site from being built. |
+| **checked** | Nera Pro has found no problem that would stop the site from being built. |
 | **committed** | Your change is saved. |
 | **building…**, then **built** | Your website is being put together with the change. |
 | **live** | Visitors see the change. |
 
-While this runs, the box is headed **Your change is on its way**. When it says **Your change is live**, open the page on your website. If you still see the old text there, reload the page.
+While this is running, the heading says **Your change is on its way**. You don't have to wait for it: once your change is saved, you can close the page or go on with the next one.
 
-If the box says something else in the end, such as **Your change is saved** or **the build failed**, read [When a build fails](/content/when-a-build-fails.html).
+When the heading says **Your change is live**, open the page on your website and have a look. If you still see the old text there, it usually helps to reload the page.
 
-You do not have to wait. Once your change is saved, you can close the page or edit the next one.
+Sometimes there is something else in the box at the end, for example **Your change is saved** or **the build failed**. What that means and what you can do is described in [When a build fails](/content/when-a-build-fails.html).
 
 ## Good to know
 
-- **There is no saving without publishing.** If you leave a page with unsaved changes, Nera Pro asks **Leave without publishing?** Choose **Keep editing** to stay. **Discard and leave** throws your changes away.
-- **If the check finds a problem,** nothing is published. Nera Pro tells you what is wrong, and your text stays in the editor. [When a build fails](/content/when-a-build-fails.html) says what to do then.
-- **Where is my website?** Its address is at the top of the page list, under the name of the site.
+- **Can I save without publishing?** Yes, with **Save** next to **Publish**. Nera Pro then keeps your change, but only you see it. You find it again on the page of your site under **Not published yet**, and with **Publish all** you put everything you have saved online at once. Two things can get in the way of **Save**: if the check finds a problem, nothing is saved, just as with **Publish**. And a file you have added to the page with **Upload file** can only go out with **Publish**, so publish the page or remove the file before you save.
+- **What happens if I leave a page without saving?** Nera Pro asks **Leave without publishing?** With **Keep editing** you stay on the page, with **Discard and leave** your changes are gone.
+- **What happens if the check finds a problem?** Then nothing is published, and your website stays as it is. Nera Pro tells you what is wrong, and your text is still in the editor. The next steps are in [When a build fails](/content/when-a-build-fails.html).
+- **Where do I find my website?** Its address is above the list of pages, right under the name of the site.

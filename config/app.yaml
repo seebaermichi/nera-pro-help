@@ -40,14 +40,14 @@ translations:
         skip_link: Zum Inhalt springen
         language_label: Sprache
         topics_label: Alle Anleitungen
-        group_content: Website bearbeiten
-        group_setup: Website einrichten
+        group_content: Webseite bearbeiten
+        group_setup: Webseite einrichten
         group_account: Team und Konto
-        group_developers: Sie bauen die Website für Kunden?
+        group_developers: Sie bauen die Webseite für Ihre Kundschaft?
         legal_label: Rechtliches
         legal_notice: Impressum
         privacy: Datenschutz
         terms: AGB
-        docs_question: Sie bauen oder ändern die Website selbst?
+        docs_question: Sie bauen oder ändern die Webseite selbst?
         docs_link: Zur Nera-Dokumentation
         new_tab_hint: (öffnet in neuem Tab)

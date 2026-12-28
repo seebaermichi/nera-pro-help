@@ -10,10 +10,10 @@ A guide is one Markdown file per language. No template and no configuration chan
 
    | Folder | English heading | German heading |
    |---|---|---|
-   | `content/` | Edit your site | Website bearbeiten |
-   | `setup/` | Set up a site | Website einrichten |
+   | `content/` | Edit your site | Webseite bearbeiten |
+   | `setup/` | Set up a site | Webseite einrichten |
    | `account/` | Team and account | Team und Konto |
-   | `developers/` | Building the site for a client? | Sie bauen die Website für Kunden? |
+   | `developers/` | Building the site for a client? | Sie bauen die Webseite für Ihre Kundschaft? |
 
 2. **Create `pages/<folder>/<name>.md`** for English and **`pages/de/<folder>/<name>.md`** for German, with the same file name:
 

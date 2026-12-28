@@ -1,17 +1,19 @@
 ---
 layout: pages/default.pug
-title: Eine Website für Ihre Kunden leicht bearbeitbar machen
-description: Für Entwickler und Agenturen. Wo Sie nachlesen, wie Sie eine Nera-Website für die Menschen vorbereiten, die sie pflegen.
+title: Eine Webseite für Ihre Kundschaft leicht bearbeitbar machen
+description: Für Entwickler:innen und Agenturen. Wo Sie nachlesen, wie Sie eine Nera-Webseite für die Menschen vorbereiten, die sie pflegen.
 lang: de
 slug: build-for-a-client
 order: 10
 ---
 
-Sie bauen eine Website mit Nera, und Ihre Kunden bearbeiten sie in Nera Pro. Das geht ohne Vorbereitung: Nera Pro liest die Seiten der Website und findet für die meisten Felder eine passende Eingabe. Mit einer Datei in der Website, `config/cms.yaml`, legen Sie fest, was Ihre Kunden dort lesen: verständliche Beschriftungen, Hilfetexte und den Ordner, in den eine neue Seite gehört.
+Sie bauen eine Webseite mit Nera, und danach pflegen Ihre Kundinnen und Kunden sie in Nera Pro. Das geht ohne jede Vorbereitung, denn Nera Pro liest die Seiten der Webseite und findet für die meisten Felder eine passende Eingabe.
 
-Wie das geht, steht in der Nera-Dokumentation:
+Deutlich angenehmer wird es für Ihre Kundschaft, wenn Sie der Webseite eine Datei mitgeben: `config/cms.yaml`. Damit legen Sie fest, was im Editor zu lesen ist – verständliche Beschriftungen, Hilfetexte und der Ordner, in den eine neue Seite gehört.
 
-- [Deine Website in Nera Pro leicht bearbeitbar machen](https://nera.js.org/de/tutorials/make-your-site-easy-to-edit.html), ein Tutorial, das die Datei Schritt für Schritt für einen Blog schreibt
-- [Die cms.yaml-Referenz](https://nera.js.org/de/docs/cms-yaml.html) mit allen Schlüsseln, die die Datei kennt
+Wie das geht, ist in der Nera-Dokumentation beschrieben:
 
-Ihre Kunden können Sie auf [diese Hilfe](/de/index.html) verweisen. Sie erklärt Nera Pro ohne technisches Vorwissen.
+- **Zum Mitmachen:** Das Tutorial [Deine Website in Nera Pro leicht bearbeitbar machen](https://nera.js.org/de/tutorials/make-your-site-easy-to-edit.html) schreibt die Datei Schritt für Schritt für einen Blog.
+- **Zum Nachschlagen:** [Die cms.yaml-Referenz](https://nera.js.org/de/docs/cms-yaml.html) nennt alle Schlüssel, die die Datei kennt.
+
+Und für Ihre Kundinnen und Kunden gibt es [diese Hilfe](/de/index.html). Sie erklärt Nera Pro ohne technisches Vorwissen.

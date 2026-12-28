@@ -238,7 +238,7 @@ describe('adding a guide', () => {
             links: ['/setup/zfirst.html', '/setup/second.html'],
         })
         expect(setup('de/setup/second.html')).toEqual({
-            title: 'Website einrichten',
+            title: 'Webseite einrichten',
             links: ['/de/setup/zfirst.html', '/de/setup/second.html'],
         })
         expect(readPublic(site, 'index.html')).toContain('Zfirst.</p>')
@@ -258,6 +258,6 @@ describe('adding a guide', () => {
         expect(groups(readPublic(site, 'index.html')).map(({ title }) => title))
             .toEqual(['Edit your site', 'Team and account', 'Building the site for a client?'])
         expect(groups(readPublic(site, 'de/index.html')).map(({ title }) => title))
-            .toEqual(['Sie bauen die Website für Kunden?'])
+            .toEqual(['Sie bauen die Webseite für Ihre Kundschaft?'])
     })
 })

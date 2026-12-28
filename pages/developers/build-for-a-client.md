@@ -7,11 +7,13 @@ slug: build-for-a-client
 order: 10
 ---
 
-You build a site with Nera, and your client edits it in Nera Pro. It works without any preparation: Nera Pro reads the site's pages and finds a suitable input for most fields. With one file in the site, `config/cms.yaml`, you decide what your client reads there: clear labels, help texts, and the folder in which a new page belongs.
+You build a site with Nera, and afterwards your client looks after it in Nera Pro. This works without any preparation, because Nera Pro reads the site's pages and finds a suitable input for most fields.
 
-How to do that is part of the Nera documentation:
+It gets much more pleasant for your client if you add one file to the site: `config/cms.yaml`. With it you decide what they read in the editor – clear labels, help texts and the folder in which a new page belongs.
 
-- [Make your site easy to edit in Nera Pro](https://nera.js.org/tutorials/make-your-site-easy-to-edit.html), a tutorial that writes the file step by step for a blog
-- [The cms.yaml reference](https://nera.js.org/docs/cms-yaml.html), with every key the file can have
+How to do that is described in the Nera documentation:
 
-You can send your client to [this help](/index.html). It explains Nera Pro without assuming any technical knowledge.
+- **To follow along:** the tutorial [Make your site easy to edit in Nera Pro](https://nera.js.org/tutorials/make-your-site-easy-to-edit.html) writes the file step by step for a blog.
+- **To look things up:** [The cms.yaml reference](https://nera.js.org/docs/cms-yaml.html) lists every key the file can have.
+
+And for your client there is [this help](/index.html). It explains Nera Pro without assuming any technical knowledge.
