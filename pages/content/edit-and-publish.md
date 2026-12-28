@@ -18,7 +18,7 @@ And you can't break anything by trying it out: as long as you don't click on **P
 
 ## Change it
 
-![The editor with the page "About": the text on the left, the page settings on the right, and "Unsaved changes" next to the Publish button at the top](/images/edit-page-editor.png)
+![The editor with the page "About": the text on the left, the page settings on the right, and "Unsaved changes" next to the Save and Publish buttons at the top](/images/edit-page-editor.png)
 
 The editor consists of two parts:
 

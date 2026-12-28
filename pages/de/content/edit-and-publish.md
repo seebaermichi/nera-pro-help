@@ -20,7 +20,7 @@ Die Oberfläche von Nera Pro ist auf Englisch. Deshalb stehen die Namen der Scha
 
 ## Die Seite ändern
 
-![Der Editor mit der Seite „About“: links der Text, rechts die Seiteneinstellungen, oben neben der Schaltfläche „Publish“ der Hinweis „Unsaved changes“](/images/edit-page-editor.png)
+![Der Editor mit der Seite „About“: links der Text, rechts die Seiteneinstellungen, oben neben den Schaltflächen „Save“ und „Publish“ der Hinweis „Unsaved changes“](/images/edit-page-editor.png)
 
 Der Editor besteht aus zwei Teilen:
 
