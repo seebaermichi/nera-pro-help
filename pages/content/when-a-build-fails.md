@@ -54,7 +54,7 @@ Your change is safe, and you do not have to type it again. Only the last part di
 
 Once the cause is fixed, the website is built again and your change goes online by itself.
 
-**Do you think your change caused it?** Open the page, press **History**, choose the version before yours and press **Restore this version**, then **Restore**. This publishes the old version again.
+**Do you think your change caused it?** Open the page, press **History**, choose the version before yours and press **Restore this version**, then **Restore**. This publishes the old version again. [Undo a change](/content/undo-a-change.html) explains it step by step.
 
 ## Your change is saved
 

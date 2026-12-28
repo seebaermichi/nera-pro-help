@@ -54,7 +54,7 @@ Ihre Änderung ist sicher, Sie müssen nichts noch einmal schreiben. Nur der let
 
 Ist die Ursache behoben, wird die Website neu gebaut, und Ihre Änderung geht von selbst online.
 
-**Glauben Sie, dass Ihre Änderung schuld ist?** Öffnen Sie die Seite, klicken Sie auf **History** (Verlauf), wählen Sie die Fassung vor Ihrer und klicken Sie auf **Restore this version** (Diese Fassung wiederherstellen), dann auf **Restore**. Damit wird die alte Fassung wieder veröffentlicht.
+**Glauben Sie, dass Ihre Änderung schuld ist?** Öffnen Sie die Seite, klicken Sie auf **History** (Verlauf), wählen Sie die Fassung vor Ihrer und klicken Sie auf **Restore this version** (Diese Fassung wiederherstellen), dann auf **Restore**. Damit wird die alte Fassung wieder veröffentlicht. Schritt für Schritt steht es in [Eine Änderung rückgängig machen](/de/content/undo-a-change.html).
 
 ## Nur gespeichert
 
