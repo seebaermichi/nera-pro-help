@@ -25,6 +25,8 @@ The editor consists of two parts:
 - **The text** is in the large box. A few signs in it take care of the formatting: a line that starts with `##` becomes a heading, and a line that starts with `-` becomes an entry of a list. You don't have to remember them, because the buttons above the text write them for you. There are buttons for headings, bold, italic, links, lists and [images](/content/images-and-files.html).
 - **Page settings** contain everything else, for example the title and the description for search engines. You find them next to the text, or below it on a narrow screen. Which settings there are depends on how your site was built.
 
+Headings, links and HTML stand out from the rest of the text, so you can see at a glance what belongs to the formatting. Perhaps you have typed an address over three lines before, and on your website it ended up in a single one. That is why the sign **↵** shows you where a line really ends on your website. If it's missing, type two spaces at the end of the line, and it appears. Don't worry about the sign itself: it's only there to help you, and visitors never see it.
+
 As soon as you have changed something, **Unsaved changes** appears at the top.
 
 If you want to see what your text looks like with its headings and lists, click on **Preview**. The preview is deliberately plain: it doesn't show the fonts and colours, the header or the menu of your site. With **Write** you get back to the text.
