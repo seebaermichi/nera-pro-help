@@ -87,7 +87,7 @@ Was Sie nur gespeichert und nicht veröffentlicht haben, wird in allen Teams gel
 ### Wenn Sie einen bezahlten Tarif haben
 
 - **Sie sind allein im Team:** Der Tarif endet sofort, auch wenn der Monat noch nicht vorbei ist, und es kommt keine weitere Rechnung. Möchten Sie den Rest des Monats noch nutzen, warten Sie mit dem Löschen. Eine Rechnung, die Sie schon bekommen haben, müssen Sie trotzdem noch bezahlen.
-- **Es gehören noch andere zum Team:** Das Abonnement läuft weiter, und die Rechnungen kommen weiterhin an Ihre E-Mail-Adresse und mit Ihren Rechnungsdaten. [Kündigen Sie es](/de/account/plan-and-billing.html) deshalb, bevor Sie Ihr Konto löschen. Das Team behält den Tarif bis zum Ende des Monats, den Sie bezahlt haben, und die neue Inhaber:in kann ihn dann im eigenen Namen wieder buchen.
+- **Es gehören noch andere zum Team:** Das Abonnement läuft weiter, und die nächste Rechnung geht an die E-Mail-Adresse der neuen Inhaber:in. Name und Anschrift darauf bleiben aber Ihre, bis die neue Inhaber:in sie [ändert](/de/account/plan-and-billing.html). Sagen Sie ihr deshalb Bescheid, und geben Sie eine Rechnung weiter, die noch nicht bezahlt ist, denn nur Sie haben sie bekommen. Möchte niemand den Tarif weiter bezahlen, [kündigen Sie ihn](/de/account/plan-and-billing.html), bevor Sie Ihr Konto löschen.
 
 ### So löschen Sie es
 

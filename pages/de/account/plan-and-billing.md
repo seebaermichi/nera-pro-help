@@ -87,10 +87,10 @@ Ihre Webseiten bleiben auf jeden Fall online. Möchten Sie später wieder einen 
 
 Eine Rechnung wird schon einmal übersehen. Deshalb endet Ihr Tarif nicht gleich. Es zählt das Datum, das unter **Billing** hinter **Active until** steht. Es rückt erst dann um einen Monat weiter, wenn die Rechnung für den neuen Monat bezahlt ist:
 
-- **7 Tage nach diesem Datum** schickt Nera Pro Ihnen eine E-Mail, und unter **Billing** steht **Payment overdue since** (Zahlung überfällig seit) mit einem Datum. Ihr Tarif gilt noch. Bezahlen Sie die offene Rechnung jetzt.
-- **14 Tage nach diesem Datum** endet das Abonnement, und Ihr Team ist wieder bei **Free**. Gelöscht wird nichts, die offene Rechnung müssen Sie aber trotzdem noch bezahlen.
+- **14 Tage nach diesem Datum** schickt Nera Pro Ihnen eine E-Mail, und unter **Billing** steht **Payment overdue since** (Zahlung überfällig seit) mit einem Datum. Ihr Tarif gilt noch. Bezahlen Sie die offene Rechnung jetzt.
+- **21 Tage nach diesem Datum** endet das Abonnement, und Ihr Team ist wieder bei **Free**. Gelöscht wird nichts, die offene Rechnung müssen Sie aber trotzdem noch bezahlen.
 
-Bei Ihrer ersten Rechnung haben Sie also reichlich Zeit. Jede spätere wird aber in der Regel genau an diesem Datum erstellt, deshalb endet der Tarif, wenn die 14 Tage für die Überweisung vorbei sind. Bezahlen Sie sie am besten in der ersten Woche, dann bekommen Sie auch keine Erinnerung.
+Bei Ihrer ersten Rechnung haben Sie also reichlich Zeit. Jede spätere wird aber in der Regel genau an diesem Datum erstellt, deshalb kommt die E-Mail, sobald die 14 Tage für die Überweisung vorbei sind. Danach haben Sie noch eine Woche, bevor der Tarif endet.
 
 <h2 id="read-only">Wenn sich eine Webseite nur noch ansehen lässt</h2>
 
@@ -117,6 +117,6 @@ Liegen Sie über der Grenze, wird nichts gelöscht, und Sie können weiter schre
 ## Gut zu wissen
 
 - **Wo finde ich meine früheren Rechnungen?** In Ihren E-Mails. Nera Pro listet sie nicht auf, am besten legen Sie sie deshalb gleich ab, wenn sie ankommen.
-- **Können die Rechnungen an eine andere E-Mail-Adresse gehen?** Zurzeit nicht. Sie gehen an die Inhaber:in des Teams, und für eine zweite Adresse gibt es kein Feld. Eine Regel in Ihrem Postfach, die sie weiterleitet, kann helfen.
+- **Können die Rechnungen an eine andere E-Mail-Adresse gehen?** Sie gehen immer an die Inhaber:in des Teams, und für eine zweite Adresse gibt es kein Feld. Ändern Sie unter **Settings** (Einstellungen) und **Profile** (Profil) Ihre eigene Adresse, geht die nächste Rechnung an die neue, sobald Sie auf den Link in der E-Mail geklickt haben, die sie bestätigt. Soll jemand anderes die Rechnungen bekommen, kann eine Regel in Ihrem Postfach helfen, die sie weiterleitet.
 - **Kann ich mit Kreditkarte oder per Lastschrift bezahlen?** Nein, nur per Überweisung.
 - **Was passiert in einem kleineren Tarif mit meinem Team?** Niemand fliegt aus dem Team, auch wenn es jetzt mehr Personen als Plätze sind. Mehr dazu steht in [Das Team einladen](/de/account/invite-your-team.html).

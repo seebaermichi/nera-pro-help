@@ -87,7 +87,7 @@ Whatever you have only saved and not published is deleted in every team.
 ### If you have a paid plan
 
 - **You are alone in the team:** the plan ends at once, even if the month isn't over yet, and no further invoice comes. If you want to use the rest of the month, wait with deleting. An invoice you have already received still has to be paid.
-- **There are others in the team:** the subscription goes on, and the invoices keep coming to your email address and with your billing details. So [cancel it](/account/plan-and-billing.html) before you delete your account. The team keeps its plan until the end of the month you have paid for, and the new owner can subscribe again in their own name.
+- **There are others in the team:** the subscription goes on, and the next invoice goes to the new owner's email address. The name and address on it stay yours, though, until the new owner [corrects them](/account/plan-and-billing.html). So tell them about it, and pass on an invoice that hasn't been paid yet, because only you have received it. If nobody wants to go on paying for the plan, [cancel it](/account/plan-and-billing.html) before you delete your account.
 
 ### Delete it
 

@@ -87,10 +87,10 @@ Your websites stay online in any case. If you want a bigger plan again later, cl
 
 It happens that an invoice is overlooked. That is why your plan doesn't stop right away. What counts is the date after **Active until** under **Billing**. It only moves on by a month when the invoice for the new month has been paid:
 
-- **7 days after that date,** Nera Pro sends you an email, and **Billing** says **Payment overdue since** and a date. Your plan still applies. Pay the open invoice now.
-- **14 days after that date,** the subscription ends, and your team goes back to **Free**. Nothing is deleted, but the open invoice still has to be paid.
+- **14 days after that date,** Nera Pro sends you an email, and **Billing** says **Payment overdue since** and a date. Your plan still applies. Pay the open invoice now.
+- **21 days after that date,** the subscription ends, and your team goes back to **Free**. Nothing is deleted, but the open invoice still has to be paid.
 
-With your first invoice, you therefore have a good deal of time. Every later one is usually issued on that very date, though, so the plan ends when the 14 days you have to pay it are over. It is best to pay it within the first week, then you don't get a reminder either.
+With your first invoice, you therefore have a good deal of time. Every later one is usually issued on that very date, though, so the email comes as soon as the 14 days you have to pay it are over. After that, you have one more week before the plan ends.
 
 <h2 id="read-only">When a site is read-only</h2>
 
@@ -117,6 +117,6 @@ If you are over the limit, nothing is deleted, and you can go on writing and pub
 ## Good to know
 
 - **Where do I find my earlier invoices?** In your emails. Nera Pro doesn't list them, so it is best to keep them right when they arrive.
-- **Can the invoices go to another email address?** Not at the moment. They go to the owner of the team, and there is no field for a second address. A rule in your mailbox that forwards them can help.
+- **Can the invoices go to another email address?** They always go to the owner of the team, and there is no field for a second address. If you change your own address under **Settings** and **Profile**, the next invoice goes to the new one, as soon as you have clicked on the link in the email that confirms it. To pass invoices on to somebody else, a rule in your mailbox that forwards them can help.
 - **Can I pay by credit card or direct debit?** No, only by bank transfer.
 - **What happens to my team in a smaller plan?** Nobody is thrown out, even if there are now more people than seats. More about this is in [Invite your team](/account/invite-your-team.html).
