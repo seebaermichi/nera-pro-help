@@ -9,6 +9,8 @@ order: 10
 
 In drei Schritten macht Nera Pro aus einem fertigen Beispiel, einem **Starter**, Ihre eigene Website. Danach ersetzen Sie die Beispieltexte durch Ihre eigenen.
 
+Sie haben schon eine Website, die mit Nera gebaut ist? Dann [verbinden Sie sie](/de/setup/connect-a-site.html).
+
 Sie brauchen ein Konto bei [GitHub](https://github.com), ein kostenloses genügt. GitHub bewahrt die Dateien Ihrer Website in einem **Repository** auf, das ist ein Ordner mit einem Verlauf. Die Website gehört Ihnen, nicht Nera Pro.
 
 **Gut zu wissen, bevor Sie anfangen:** Wenn Sie gleich veröffentlichen, kann jeder die Website sehen, sobald sie fertig ist, und zwar noch mit den Beispielseiten des Starters. Auch das Repository mit seinen Dateien kann dann jeder sehen. Möchten Sie erst in Ruhe an der Website arbeiten, wählen Sie [Nur das Repository anlegen](#only-create-the-repository).

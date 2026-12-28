@@ -28,6 +28,7 @@ const LINKED_FROM_NERA_PRO = [
     'content/undo-a-change.html',
     'content/translate-a-page.html',
     'setup/create-a-site.html',
+    'setup/connect-a-site.html',
 ].flatMap((page) => [page, `de/${page}`])
 
 // Builds a copy of the site, so the tests never touch the working copy. With
@@ -136,6 +137,12 @@ describe('the help site', () => {
         const page = $(readPublic(site, `${folder}content/when-a-build-fails.html`))
         expect(page('h2').first().attr('id')).toBe('nothing-was-published')
         expect(page('[id=nothing-was-published]')).toHaveLength(1)
+    })
+
+    it.each(['', 'de/'])('keeps the section a rejected GitLab token links to in %ssetup/connect-a-site.html', (folder) => {
+        const page = $(readPublic(site, `${folder}setup/connect-a-site.html`))
+        expect(page('h2[id=token-expired]')).toHaveLength(1)
+        expect(page('[id=token-expired]')).toHaveLength(1)
     })
 
     it('lists every guide once in the navigation of every page in its language', () => {
