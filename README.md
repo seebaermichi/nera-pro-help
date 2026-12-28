@@ -40,7 +40,7 @@ A guide is one Markdown file per language. No template and no configuration chan
 
 The guide then shows up in the navigation of every page and, with its description, on the home page. A group without a guide is not shown.
 
-The file name is the address: `pages/content/create-a-page.md` becomes `/content/create-a-page.html`. Nera Pro links to some pages, listed in `test/site.test.js`; never rename those. It also links the section "Nothing was published" of `when-a-build-fails.md`, so that heading is written as HTML with a fixed `id`, the same in both languages.
+The file name is the address: `pages/content/create-a-page.md` becomes `/content/create-a-page.html`. Nera Pro links to some pages, listed in `test/site.test.js`; never rename those. It also links two sections: "Nothing was published" of `content/when-a-build-fails.md` and "When the GitLab token has expired" of `setup/connect-a-site.md`. Their headings are therefore written as HTML with a fixed `id`, the same in both languages.
 
 ### Screenshots
 
