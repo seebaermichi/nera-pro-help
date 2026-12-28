@@ -33,6 +33,7 @@ const LINKED_FROM_NERA_PRO = [
     'setup/use-your-own-domain.html',
     'account/invite-your-team.html',
     'account/plan-and-billing.html',
+    'account/secure-your-account.html',
 ].flatMap((page) => [page, `de/${page}`])
 
 // Builds a copy of the site, so the tests never touch the working copy. With
