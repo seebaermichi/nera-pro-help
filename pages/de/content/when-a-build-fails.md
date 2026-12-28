@@ -16,7 +16,7 @@ Ihre Website läuft weiter, egal was die Meldung sagt: Besucher sehen die letzte
 | **Your change is saved, but the build failed** (gespeichert, aber der Bau der Website ist fehlgeschlagen) | Ja | Noch nicht |
 | **Your change is saved** (Ihre Änderung ist gespeichert) | Ja | Das hängt von Ihrer Website ab |
 
-## Nichts wurde veröffentlicht
+<h2 id="nothing-was-published">Nichts wurde veröffentlicht</h2>
 
 ![Ein roter Kasten mit der Überschrift „Nothing was published — this site does not build.“ Darunter steht auf Englisch, dass auch ein Problem in einer anderen Datei die Änderung aufhält und dass die Änderung noch da ist](/images/nothing-published.png)
 

@@ -116,6 +116,12 @@ describe('the help site', () => {
         expect(built.map(({ file }) => file)).toEqual(expect.arrayContaining(LINKED_FROM_NERA_PRO))
     })
 
+    it.each(['', 'de/'])('keeps the section a refused publish links to in %scontent/when-a-build-fails.html', (folder) => {
+        const page = $(readPublic(site, `${folder}content/when-a-build-fails.html`))
+        expect(page('h2').first().attr('id')).toBe('nothing-was-published')
+        expect(page('[id=nothing-was-published]')).toHaveLength(1)
+    })
+
     it('lists every guide once in the navigation of every page in its language', () => {
         for (const { file, html } of built) {
             const own = (file.startsWith('de/') ? german : english).filter((source) => !source.endsWith('index.md'))

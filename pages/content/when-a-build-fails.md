@@ -16,7 +16,7 @@ Your website keeps running, whatever the message says: visitors go on seeing the
 | **Your change is saved, but the build failed** | Yes | Not yet |
 | **Your change is saved** | Yes | It depends on your site |
 
-## Nothing was published
+<h2 id="nothing-was-published">Nothing was published</h2>
 
 ![A red box with the heading "Nothing was published — this site does not build." It says that a problem in another file blocks the change too, and that the edit is still there](/images/nothing-published.png)
 
