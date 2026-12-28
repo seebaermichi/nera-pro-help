@@ -31,7 +31,7 @@ Every person in the team needs a **seat**, and your plan decides how many there 
 | **Studio** | 8 | you and 7 others |
 | **Agency** | 25 | you and 24 others |
 
-So with **Free** you can't invite anybody yet. You find the bigger plans and their prices in the settings under **Billing**. If your team has never had one of them, you can try one there for 14 days with **Start trial**, free of charge and without an invoice.
+So with **Free** you can't invite anybody yet. You find the bigger plans and their prices in the settings under **Billing**, and [Plan, billing and storage](/account/plan-and-billing.html) describes how to get one. If your team has never had one of them, you can try one for 14 days with **Start trial**, free of charge and without an invoice.
 
 ## Invite somebody
 

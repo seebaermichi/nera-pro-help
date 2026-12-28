@@ -32,6 +32,7 @@ const LINKED_FROM_NERA_PRO = [
     'setup/connect-a-site.html',
     'setup/use-your-own-domain.html',
     'account/invite-your-team.html',
+    'account/plan-and-billing.html',
 ].flatMap((page) => [page, `de/${page}`])
 
 // Builds a copy of the site, so the tests never touch the working copy. With
@@ -146,6 +147,12 @@ describe('the help site', () => {
         const page = $(readPublic(site, `${folder}setup/connect-a-site.html`))
         expect(page('h2[id=token-expired]')).toHaveLength(1)
         expect(page('[id=token-expired]')).toHaveLength(1)
+    })
+
+    it.each(['', 'de/'])('keeps the section a read-only site links to in %saccount/plan-and-billing.html', (folder) => {
+        const page = $(readPublic(site, `${folder}account/plan-and-billing.html`))
+        expect(page('h2[id=read-only]')).toHaveLength(1)
+        expect(page('[id=read-only]')).toHaveLength(1)
     })
 
     it('lists every guide once in the navigation of every page in its language', () => {

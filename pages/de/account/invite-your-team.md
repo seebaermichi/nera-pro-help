@@ -31,7 +31,7 @@ Jede Person im Team braucht einen **seat** (Platz), und wie viele es gibt, besti
 | **Studio** | 8 | Sie und 7 weitere |
 | **Agency** | 25 | Sie und 24 weitere |
 
-Mit **Free** können Sie also noch niemanden einladen. Die größeren Tarife und ihre Preise finden Sie in den Einstellungen unter **Billing** (Abrechnung). Hatte Ihr Team noch nie einen davon, können Sie dort einen mit **Start trial** (Probezeit beginnen) 14 Tage lang ausprobieren, kostenlos und ohne Rechnung.
+Mit **Free** können Sie also noch niemanden einladen. Die größeren Tarife und ihre Preise finden Sie in den Einstellungen unter **Billing** (Abrechnung), und wie Sie einen davon bekommen, ist in [Tarif, Abrechnung und Speicherplatz](/de/account/plan-and-billing.html) beschrieben. Hatte Ihr Team noch nie einen davon, können Sie einen mit **Start trial** (Probezeit beginnen) 14 Tage lang ausprobieren, kostenlos und ohne Rechnung.
 
 ## Jemanden einladen
 
