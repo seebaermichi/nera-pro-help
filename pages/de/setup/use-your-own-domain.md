@@ -31,6 +31,8 @@ Zeigt die Domain schon eine andere Webseite, oder nutzen Sie sie für E-Mails? D
 3. Geben Sie die Domain ein, ohne `https://` und ohne etwas dahinter, zum Beispiel `www.example.com`.
 4. Klicken Sie auf **Use this domain** (Diese Domain verwenden).
 
+**Hat Ihre Domain einen Umlaut oder einen Akzent,** wie `www.bäckerei.example`? Dann braucht Nera Pro ihre andere Schreibweise, die mit `xn--`, hier `www.xn--bckerei-5wa.example`. Es ist dieselbe Domain, nur mit einfachen Buchstaben geschrieben, denn GitHub nimmt sie nur so an. Suchen Sie diese Schreibweise bei Ihrem Domain-Anbieter, wo sie zum Beispiel **Punycode** oder **ACE** heißt, oder fragen Sie dort danach.
+
 Nera Pro stellt die Domain dann bei GitHub ein und baut Ihre Webseite für die neue Adresse noch einmal. Unter der Meldung stehen jetzt die Einträge, die Ihre Domain braucht. Lassen Sie diese Seite bitte offen, denn Sie brauchen sie gleich.
 
 ## Die Einträge beim Domain-Anbieter setzen

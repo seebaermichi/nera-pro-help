@@ -42,7 +42,7 @@ Für GitLab braucht Nera Pro ein **Access Token** (Zugriffstoken). Das ist ein l
 1. Öffnen Sie in GitLab das Projekt Ihrer Webseite. Wählen Sie im Menü links **Settings** (Einstellungen) und dann **Access tokens** (Zugriffstoken).
 2. Klicken Sie auf **Add new token** (Neues Token hinzufügen) und füllen Sie das Formular aus:
    - **Token name** (Name des Tokens): `Nera Pro`. Unter diesem Namen erscheinen in GitLab später die Änderungen, die Sie veröffentlichen.
-   - **Expiration date** (Ablaufdatum): GitLab schlägt einen Tag in etwa einem Monat vor. Wählen Sie einen späteren, höchstens ein Jahr im Voraus, und tragen Sie ihn in Ihren Kalender ein.
+   - **Expiration date** (Ablaufdatum): GitLab schlägt einen Tag in etwa einem Monat vor. Wählen Sie einen späteren, höchstens ein Jahr im Voraus, und tragen Sie ihn in Ihren Kalender ein. Schon 14 Tage vorher erinnert Sie auch Nera Pro unter **Your sites** daran.
    - **Select a role** (Eine Rolle wählen): **Maintainer**.
    - **Select scopes** (Rechte wählen): nur **api**.
 3. Klicken Sie unten auf **Create project access token** (Projekt-Zugriffstoken anlegen).
@@ -83,9 +83,9 @@ Klicken Sie bei Ihrer Webseite auf **Edit pages** (Seiten bearbeiten), um ihre S
 
 <h2 id="token-expired">Wenn das GitLab-Token abgelaufen ist</h2>
 
-Irgendwann gilt das Token nicht mehr, entweder weil sein Ablaufdatum erreicht ist oder weil jemand es in GitLab zurückgenommen hat. Ihre Webseite bleibt online, aber Nera Pro kann ihre Dateien nicht mehr lesen und nicht mehr ändern. Leider warnt es Sie nicht vorher. Danach meldet es: **The GitLab token no longer works. Enter a new one.** (Das GitLab-Token gilt nicht mehr. Geben Sie ein neues ein.)
+Irgendwann gilt das Token nicht mehr, entweder weil sein Ablaufdatum erreicht ist oder weil jemand es in GitLab zurückgenommen hat. Ihre Webseite bleibt online, aber Nera Pro kann ihre Dateien nicht mehr lesen und nicht mehr ändern. Damit das Ablaufdatum Sie nicht überrascht, nennt es Ihnen eine Meldung unter **Your sites** und auf der Seite der Webseite schon 14 Tage vorher: **The GitLab token expires on …** (Das GitLab-Token läuft ab am …). Wenn Sie das Token dann ersetzen, können Sie ohne Unterbrechung weiterarbeiten. Hat GitLab es einmal abgelehnt, lautet die Meldung: **The GitLab token no longer works. Enter a new one.** (Das GitLab-Token gilt nicht mehr. Geben Sie ein neues ein.)
 
-Das ist schnell behoben:
+Beides ist auf demselben Weg schnell behoben:
 
 1. [Legen Sie in GitLab ein neues Token an](#create-a-token), genau wie das erste.
 2. Klicken Sie in Nera Pro unter **Your sites** in der Meldung auf **Replace token** (Token ersetzen). Die Seite der Webseite öffnet sich, und dort hat die Meldung ein Feld.

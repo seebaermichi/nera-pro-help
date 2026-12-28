@@ -24,6 +24,8 @@ Wichtiger ist die Frage, ob Ihre Änderung gespeichert wurde. Das verraten Ihnen
 
 Nera Pro prüft die ganze Webseite, bevor es etwas veröffentlicht. Diesmal hat es ein Problem gefunden und deshalb aufgehört. Ihr Text steht noch im Editor, aber nur dort. **Schließen Sie die Seite also bitte noch nicht.**
 
+Haben Sie auf **Save** (Speichern) geklickt, steht im Kasten stattdessen **Nothing was saved — this site does not build.** (Nichts wurde gespeichert, diese Webseite lässt sich nicht bauen.) Der Grund ist derselbe, denn auch vor dem Speichern prüft Nera Pro die ganze Webseite, und der Weg heraus auch. Nur klicken Sie am Ende wieder auf **Save**.
+
 1. **Suchen Sie in den Seiteneinstellungen einen roten Hinweis an einem Feld.** Gibt es einen, steckt das Problem in diesem Feld. Korrigieren Sie es, oder machen Sie rückgängig, was Sie dort geändert haben.
 2. **Suchen Sie im roten Kasten einen Dateinamen.** Ist es die Seite, die Sie gerade bearbeiten, steckt das Problem in dieser Seite. Ist es eine andere Datei, liegt es nicht an Ihrem Text.
 3. **Klicken Sie noch einmal auf Publish**, wenn das Problem behoben ist.

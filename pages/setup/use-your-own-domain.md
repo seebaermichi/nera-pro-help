@@ -31,6 +31,8 @@ Does the domain already show another website, or do you use it for email? Then c
 3. Type the domain, without `https://` and without anything after it, for example `www.example.com`.
 4. Click on **Use this domain**.
 
+**Does your domain have an umlaut or an accent,** as in `www.bäckerei.example`? Then Nera Pro needs its other spelling, the one with `xn--`, here `www.xn--bckerei-5wa.example`. It is the same domain, only written with plain letters, because GitHub accepts it only like that. Look for this spelling at your domain provider, where it may be called **Punycode** or **ACE**, or ask them for it.
+
 Nera Pro then sets the domain at GitHub and builds your site once more for the new address. Below the message you now see the records your domain needs. Please leave this page open, because you need them in a moment.
 
 ## Set the records at your domain provider

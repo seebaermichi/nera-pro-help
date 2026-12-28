@@ -42,7 +42,7 @@ For GitLab, Nera Pro needs an **access token**. This is a long password that you
 1. In GitLab, open the project of your website. In the menu on the left, choose **Settings**, then **Access tokens**.
 2. Click on **Add new token** and fill in the form:
    - **Token name:** `Nera Pro`. The changes you publish later appear in GitLab under this name.
-   - **Expiration date:** GitLab suggests a day in about a month. Choose a later one, at most a year ahead, and put it in your calendar.
+   - **Expiration date:** GitLab suggests a day in about a month. Choose a later one, at most a year ahead, and put it in your calendar. From 14 days before, Nera Pro also reminds you under **Your sites**.
    - **Select a role:** **Maintainer**.
    - **Select scopes:** only **api**.
 3. Click on **Create project access token** at the bottom.
@@ -83,9 +83,9 @@ Click on **Edit pages** on your site to see its pages. How to go on from there i
 
 <h2 id="token-expired">When the GitLab token has expired</h2>
 
-At some point the token stops working, either because its expiration date has come or because somebody has revoked it in GitLab. Your website stays online, but Nera Pro can no longer read or change its files. Unfortunately it doesn't warn you before. Afterwards it says: **The GitLab token no longer works. Enter a new one.**
+At some point the token stops working, either because its expiration date has come or because somebody has revoked it in GitLab. Your website stays online, but Nera Pro can no longer read or change its files. So that the expiration date doesn't take you by surprise, a message under **Your sites** and on the page of the site tells you the date from 14 days before: **The GitLab token expires on …** If you replace the token then, you can keep working without a break. Once GitLab has refused it, the message is: **The GitLab token no longer works. Enter a new one.**
 
-This is quickly put right:
+Both are quickly put right in the same way:
 
 1. [Create a new token](#create-a-token) in GitLab, just like the first one.
 2. In Nera Pro, click on **Replace token** in the message under **Your sites**. The page of the site opens, and there the message has a field.

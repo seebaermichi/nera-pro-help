@@ -24,6 +24,8 @@ The more important question is whether your change was saved. The first words of
 
 Nera Pro checks the whole site before it publishes anything. This time it found a problem, and that is why it stopped. Your text is still in the editor, but only there. So **please don't close the page yet.**
 
+If you clicked on **Save**, the box says **Nothing was saved — this site does not build.** instead. The reason is the same, because Nera Pro checks the whole site before saving too, and so is the way out. Only click on **Save** again at the end.
+
 1. **Look for a red note on a field** in the page settings. If there is one, the problem is in that field. Correct it, or undo what you changed there.
 2. **Look for a file name in the red box.** If it is the page you are editing, the problem is in this page. If it is another file, it has nothing to do with your text.
 3. **Click on Publish again** when the problem is gone.
