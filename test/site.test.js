@@ -27,6 +27,7 @@ const LINKED_FROM_NERA_PRO = [
     'content/when-a-build-fails.html',
     'content/undo-a-change.html',
     'content/translate-a-page.html',
+    'setup/create-a-site.html',
 ].flatMap((page) => [page, `de/${page}`])
 
 // Builds a copy of the site, so the tests never touch the working copy. With
@@ -166,6 +167,15 @@ describe('the help site', () => {
             for (const url of [...links, ...resources(html)].filter((link) => !/^(https:|mailto:|#)/.test(link))) {
                 expect(url, file).toMatch(/^\/[^/]/)
                 expect(fs.existsSync(path.join(site, 'public', withoutQuery(url))), `${file} -> ${url}`).toBe(true)
+            }
+        }
+    })
+
+    it('links within a page only to sections that exist', () => {
+        for (const { file, html } of built) {
+            const page = $(html)
+            for (const url of page('a[href^="#"]').get().map((link) => page(link).attr('href'))) {
+                expect(page(`[id="${url.slice(1)}"]`), `${file} -> ${url}`).toHaveLength(1)
             }
         }
     })
