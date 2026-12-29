@@ -103,7 +103,9 @@ Die Webseiten, die schon am längsten in Nera Pro sind, bleiben, wie sie sind, u
 
 Damit Sie wieder daran arbeiten können, wählen Sie einen Tarif, der alle Ihre Webseiten enthält. Die Meldung nennt einen, der groß genug ist. Sobald Sie ihn haben, lässt sich die Webseite wieder bearbeiten, ohne dass Sie noch etwas tun müssen.
 
-Welche Webseiten Sie nur ansehen können, lässt sich nicht aussuchen, und zurzeit lässt sich auch keine Webseite aus Nera Pro entfernen, um Platz für eine andere zu machen. Die Seiten und Dateien gehören aber weiterhin Ihnen: Sie liegen in Ihrem Konto bei GitHub oder GitLab, und wer sich dort auskennt, kann sie auch dort ändern.
+Welche Webseiten Sie nur ansehen können, lässt sich nicht aussuchen, und zurzeit lässt sich auch keine Webseite aus Nera Pro entfernen, um Platz für eine andere zu machen. Eine Ausnahme gibt es: Kümmert sich Nera Pro für Sie nur um die Seiten einer App, finden Sie den Abschnitt **Disconnect** (Trennen), wenn Sie sie unter **Your sites** öffnen. Als Inhaber:in des Teams nehmen Sie sie dort mit **Disconnect this project** (Dieses Projekt trennen) aus Nera Pro heraus. Die App behält ihre Seiten, aber was jemand im Team nur gespeichert hat, geht verloren. Konnten Sie sie noch bearbeiten, bekommt ihren Platz die Webseite, die schon am längsten in Nera Pro ist und sich bisher nur ansehen ließ.
+
+Die Seiten und Dateien gehören aber weiterhin Ihnen: Sie liegen in Ihrem Konto bei GitHub oder GitLab, und wer sich dort auskennt, kann sie auch dort ändern.
 
 ## Wenn der Speicherplatz knapp wird
 

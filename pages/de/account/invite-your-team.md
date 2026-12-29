@@ -50,6 +50,7 @@ Wenn Nera Pro die Einladung nicht verschickt, steht der Grund direkt unter dem F
 | **Your Solo plan includes 3 seats. Upgrade to Studio for up to 8 seats.** (Ihr Tarif Solo enthält 3 Plätze. Mit Studio sind es bis zu 8. Oder dasselbe mit einem anderen Tarif.) | Alle Plätze sind belegt. Wählen Sie einen größeren Tarif, entfernen Sie jemanden, oder ziehen Sie eine Einladung zurück, die nicht mehr gebraucht wird. |
 | **This address already has a pending invitation.** (Diese Adresse hat schon eine offene Einladung.) | Die Person ist bereits eingeladen. Findet sie die E-Mail nicht, hilft oft ein Blick in den Spam-Ordner. Für eine neue E-Mail ziehen Sie die Einladung zuerst zurück und laden die Person dann noch einmal ein. |
 | **This person is already a member of the team.** (Diese Person ist schon im Team.) | Es gibt nichts mehr zu tun. |
+| **No invitation was sent, because you can send at most 30 an hour. Please try again later.** (Es wurde keine Einladung verschickt, denn mehr als 30 pro Stunde sind nicht möglich. Bitte versuchen Sie es später noch einmal.) | Sie haben in kurzer Zeit sehr viele Einladungen verschickt. Laden Sie die übrigen Personen in einer Stunde ein. Eine Einladung zurückzuziehen hilft hier nicht, denn ihre E-Mail ist schon unterwegs. |
 
 ## Eine Einladung annehmen
 

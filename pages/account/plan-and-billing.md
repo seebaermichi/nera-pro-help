@@ -103,7 +103,9 @@ The websites that have been in Nera Pro the longest stay as they are, as many as
 
 To be able to work on it again, choose a plan that includes all of your websites. The message names one that is big enough. As soon as you have it, the site can be edited again, without any further steps.
 
-You can't choose which websites are read-only, and at the moment a website can't be removed from Nera Pro to make room for another. The pages and files themselves are still yours, though: they are in your account at GitHub or GitLab, and whoever knows their way around there can change them there too.
+You can't choose which websites are read-only, and at the moment a website can't be removed from Nera Pro to make room for another. There is one exception: if Nera Pro only looks after the pages of an app for you, you find the section **Disconnect** when you open it under **Your sites**. As the owner of the team, you can take it out of Nera Pro there with **Disconnect this project**. The app keeps its pages, but what somebody in the team has only saved is lost. If it was one you could still edit, its place goes to the read-only website that has been in Nera Pro the longest.
+
+The pages and files themselves are still yours, though: they are in your account at GitHub or GitLab, and whoever knows their way around there can change them there too.
 
 ## When the storage is running out
 

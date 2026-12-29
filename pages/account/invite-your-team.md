@@ -50,6 +50,7 @@ If Nera Pro doesn't send the invitation, the reason is right below the field:
 | **Your Solo plan includes 3 seats. Upgrade to Studio for up to 8 seats.** (or the same with another plan) | All seats are taken. Choose a bigger plan, remove somebody, or revoke an invitation that is no longer needed. |
 | **This address already has a pending invitation.** | The person has already been invited. If they can't find the email, a look into the spam folder often helps. To send a new one, revoke the invitation first and then invite them again. |
 | **This person is already a member of the team.** | There is nothing left to do. |
+| **No invitation was sent, because you can send at most 30 an hour. Please try again later.** | You have sent a lot of invitations in a short time. Invite the others in an hour. Revoking an invitation doesn't help here, because its email has already gone out. |
 
 ## Accept an invitation
 
