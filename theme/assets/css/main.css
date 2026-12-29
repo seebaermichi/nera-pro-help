@@ -251,6 +251,19 @@ a {
     overflow-wrap: anywhere;
 }
 
+.prose pre {
+    margin: 1.5rem 0;
+    padding: 0.75rem 1rem;
+    background: var(--code);
+    white-space: pre-wrap;
+}
+
+.prose pre code {
+    padding: 0;
+    background: none;
+    line-height: 1.6;
+}
+
 .prose blockquote {
     margin: 1.5rem 0;
     padding: 0.75rem 1rem;

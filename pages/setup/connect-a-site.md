@@ -11,6 +11,8 @@ You already have a website built with [Nera](https://nera.js.org), and its files
 
 The files are in a **repository**, which is a folder with a history. GitLab also calls it a **project**. If you don't know where yours is, the person who built the site can tell you. And if you don't have a website yet, you can [create your first site](/setup/create-a-site.html).
 
+If the pages you want to edit belong to a Laravel app, read [Connect a Laravel app](/developers/connect-a-laravel-app.html) first.
+
 ## Start in Nera Pro
 
 1. Under **Your sites**, click on **Connect a repository**. If you have no site in Nera Pro yet, the button is called **Connect an existing repository**.

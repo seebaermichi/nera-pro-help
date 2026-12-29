@@ -11,6 +11,8 @@ Sie haben schon eine Webseite, die mit [Nera](https://nera.js.org/de/index.html)
 
 Die Dateien liegen in einem **Repository**, das ist ein Ordner mit einem Verlauf. GitLab nennt es auch **Projekt**. Wenn Sie nicht wissen, wo Ihres liegt, kann es Ihnen die Person sagen, die die Webseite gebaut hat. Und falls Sie noch gar keine Webseite haben, [legen Sie Ihre erste an](/de/setup/create-a-site.html).
 
+Gehören die Seiten, die Sie bearbeiten möchten, zu einer Laravel-App, lesen Sie zuerst [Eine Laravel-App verbinden](/de/developers/connect-a-laravel-app.html).
+
 ## In Nera Pro anfangen
 
 1. Klicken Sie unter **Your sites** (Ihre Webseiten) auf **Connect a repository** (Ein Repository verbinden). Haben Sie noch keine Webseite in Nera Pro, heißt die Schaltfläche **Connect an existing repository** (Ein vorhandenes Repository verbinden).
