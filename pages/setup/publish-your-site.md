@@ -9,7 +9,7 @@ order: 20
 
 You have created a website in Nera Pro and chosen **Only create the repository**. Since then, you have been able to work on it in peace, because under **Your sites** it says **Not online yet**: apart from the files on GitHub, there is nothing to see. Now it is ready, and visitors should be able to find it.
 
-It only takes a click and about two minutes. What deserves a little more thought is the question of where your website should live, because Nera Pro has no button that moves it to another place later or takes it offline again.
+It only takes a click and about two minutes. What deserves a little more thought is the question of where your website should live, because Nera Pro has no button that moves it to another place later. What you can do is [delete the project](/account/plan-and-billing.html#remove-a-website): if Nera Pro has published the website, it then takes it offline again.
 
 Does your site already say **Published**? Then you don't need this guide. How your changes get online is described in [Edit a page and publish it](/content/edit-and-publish.html).
 

@@ -79,7 +79,7 @@ Wenn Sie so weit sind, klicken Sie bei Ihrer Webseite auf **Edit pages** (Seiten
 
 ## Wenn es stockt
 
-Falls etwas nicht weitergeht, sagt Ihnen ein roter Kasten, was passiert ist, und die Schaltfläche darunter führt weiter. Von vorn anfangen müssen Sie nicht: Was schon erledigt ist, bleibt, und Nera Pro löscht nie etwas.
+Falls etwas nicht weitergeht, sagt Ihnen ein roter Kasten, was passiert ist, und die Schaltfläche darunter führt weiter. Von vorn anfangen müssen Sie nicht: Was schon erledigt ist, bleibt, und Nera Pro löscht nichts davon.
 
 | Die Meldung | Was Sie tun |
 |---|---|

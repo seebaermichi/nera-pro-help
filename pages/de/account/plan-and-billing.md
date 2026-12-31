@@ -1,7 +1,7 @@
 ---
 layout: pages/default.pug
 title: Tarif, Abrechnung und Speicherplatz
-description: Wie Sie einen Tarif ausprobieren, buchen, wechseln oder kündigen, die Rechnungsadresse ändern, und was Sie tun, wenn sich eine Webseite nur noch ansehen lässt.
+description: Wie Sie einen Tarif ausprobieren, buchen, wechseln oder kündigen, die Rechnungsadresse ändern, was Sie tun, wenn sich eine Webseite nur noch ansehen lässt, und wie Sie eine Webseite entfernen oder löschen.
 lang: de
 slug: plan-and-billing
 order: 20
@@ -103,9 +103,47 @@ Die Webseiten, die schon am längsten in Nera Pro sind, bleiben, wie sie sind, u
 
 Damit Sie wieder daran arbeiten können, wählen Sie einen Tarif, der alle Ihre Webseiten enthält. Die Meldung nennt einen, der groß genug ist. Sobald Sie ihn haben, lässt sich die Webseite wieder bearbeiten, ohne dass Sie noch etwas tun müssen.
 
-Welche Webseiten Sie nur ansehen können, lässt sich nicht aussuchen, und zurzeit lässt sich auch keine Webseite aus Nera Pro entfernen, um Platz für eine andere zu machen. Eine Ausnahme gibt es: Kümmert sich Nera Pro für Sie nur um die Seiten einer App, finden Sie den Abschnitt **Disconnect** (Trennen), wenn Sie sie unter **Your sites** öffnen. Als Inhaber:in des Teams nehmen Sie sie dort mit **Disconnect this project** (Dieses Projekt trennen) aus Nera Pro heraus. Die App behält ihre Seiten, aber was jemand im Team nur gespeichert hat, geht verloren. Konnten Sie sie noch bearbeiten, bekommt ihren Platz die Webseite, die schon am längsten in Nera Pro ist und sich bisher nur ansehen ließ.
+Welche Webseiten Sie nur ansehen können, lässt sich nicht aussuchen, aber Sie können Platz schaffen: [Entfernen Sie eine Webseite](#remove-a-website), die Sie nicht mehr brauchen, aus Nera Pro. Konnten Sie sie noch bearbeiten, bekommt ihren Platz die Webseite, die schon am längsten in Nera Pro ist und sich bisher nur ansehen ließ.
 
 Die Seiten und Dateien gehören aber weiterhin Ihnen: Sie liegen in Ihrem Konto bei GitHub oder GitLab, und wer sich dort auskennt, kann sie auch dort ändern.
+
+<h2 id="remove-a-website">Eine Webseite entfernen oder löschen</h2>
+
+Vielleicht kümmert sich ab jetzt jemand anderes um eine Webseite, oder niemand braucht sie mehr. Dann können Sie sie aus Nera Pro herausnehmen, und ihr Platz in Ihrem Tarif ist sofort wieder frei. Das können nur Personen mit der Rolle **Owner** (Inhaber:in) im Team, und es geht auch bei einer Webseite, die Sie nur ansehen können.
+
+Öffnen Sie die Webseite unter **Your sites** und gehen Sie auf der Seite ganz nach unten. Dort gibt es zwei Wege:
+
+- **Remove from Nera Pro** (Aus Nera Pro entfernen) ist für eine Webseite, die bleiben soll. Ist sie online, bleibt sie online, nur Nera Pro kümmert sich nicht mehr um sie.
+- **Delete project** (Projekt löschen) ist für eine Webseite, die weg soll. Nera Pro nimmt sie zuerst offline und vergisst sie dann.
+
+Ihre Dateien sind in beiden Fällen sicher, denn Ihr Repository löscht Nera Pro nie, und darin ist alles, was Sie veröffentlicht haben. Eines geht allerdings verloren: **Änderungen, die gespeichert, aber nicht veröffentlicht sind**, auch die von anderen in Ihrem Team. Sie sehen nur Ihre eigenen. Fragen Sie deshalb vorher die anderen, ob sie noch etwas veröffentlichen möchten.
+
+### Aus Nera Pro entfernen
+
+1. Klicken Sie auf **Remove from Nera Pro**. Ein Fenster öffnet sich und sagt Ihnen, was mit Ihrer Webseite geschieht.
+2. Klicken Sie auf **Remove** (Entfernen).
+
+Danach sind Sie wieder unter **Your sites** und sehen die Meldung **Removed … from Nera Pro. Its files are unchanged.** (… wurde aus Nera Pro entfernt. Die Dateien sind unverändert.) Falls Sie es sich anders überlegen, können Sie die Webseite wieder [verbinden](/de/setup/connect-a-site.html).
+
+**Hat Nera Pro Ihre Webseite bei Netlify veröffentlicht,** bleibt sie so online, wie sie jetzt ist, aber spätere Änderungen im Repository gehen nicht mehr online, auch nicht, wenn Sie die Webseite wieder verbinden. Nera Pro löscht nämlich auch die Zugangsdaten für Netlify, die **Secrets**, die im Repository hinterlegt sind. Die Webseite selbst bleibt in Ihrem Netlify-Konto.
+
+### Löschen und offline nehmen
+
+1. Klicken Sie auf **Delete project**. Ein Fenster öffnet sich und sagt Ihnen, was mit Ihrer Webseite geschieht. Bei Netlify wird sie endgültig gelöscht und lässt sich nicht wiederherstellen.
+2. Tragen Sie den Namen des Repositorys in das Feld ein, genau so, wie er darüber steht: **Type … to confirm** (Zur Bestätigung … eingeben).
+3. Klicken Sie noch einmal auf **Delete project**.
+
+Es kann ein paar Minuten dauern, bis die Webseite für alle verschwunden ist. Brauchen Sie auch das Repository nicht mehr, klicken Sie unter der Meldung auf **Repository settings on GitHub** (Einstellungen des Repositorys auf GitHub). Dort können Sie es löschen, ganz am Ende der Einstellungen.
+
+- **Unter Delete project ist keine Schaltfläche?** Dann kann Nera Pro die Webseite nicht offline nehmen, weil es sie nicht veröffentlicht hat. Bei einer Webseite, die Sie selbst verbunden haben, und bei einer auf einer anderen Plattform ist das immer so. Nehmen Sie die Webseite dort offline, wo sie liegt, und wählen Sie dann **Remove from Nera Pro**.
+- **In dem Fenster erscheint ein roter Kasten.** Er sagt Ihnen, warum das Projekt noch da ist. Sobald die Ursache behoben ist, klicken Sie in dem Fenster noch einmal auf **Delete project**.
+
+### Was für Sie noch zu tun bleibt
+
+- **Lesen Sie die Meldung unter Your sites.** Konnte Nera Pro nicht alles aufräumen, steht dort, was vielleicht noch online ist und wo Sie es löschen können.
+- **Löschen Sie die Einträge Ihrer eigenen Domain** beim Domain-Anbieter, wenn die Webseite jetzt offline ist. Sonst könnte jemand anderes unter Ihrer Domain seine eigene Webseite zeigen.
+- **Auf GitHub nehmen Sie den Zugriff zurück.** Öffnen Sie dort Ihre Einstellungen, dann **Applications** (Anwendungen), und klicken Sie neben Nera Pro auf **Configure** (Konfigurieren). Nehmen Sie das Repository unter **Repository access** (Zugriff auf Repositorys) aus der Liste und klicken Sie auf **Save** (Speichern). Ist es das einzige, klicken Sie stattdessen auf **Uninstall** (Deinstallieren). Gehört das Repository einer Organisation, finden Sie Nera Pro in den Einstellungen der Organisation unter **GitHub Apps**. Lassen Sie den Zugriff bestehen, kann die Webseite wieder in Nera Pro auftauchen, wenn Sie eine andere verbinden.
+- **Bei GitLab widerrufen Sie das Token**, das Sie für Nera Pro angelegt haben, außer andere Webseiten in Nera Pro benutzen es noch.
 
 ## Wenn der Speicherplatz knapp wird
 

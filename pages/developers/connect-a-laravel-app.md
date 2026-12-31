@@ -1,7 +1,7 @@
 ---
 layout: pages/default.pug
 title: Connect a Laravel app
-description: For developers. How to connect the repository of a Laravel app to Nera Pro, choose the branch for the changes, show what is live and disconnect again.
+description: For developers. How to connect the repository of a Laravel app to Nera Pro, choose the branch for the changes, show what is live and remove the project again.
 lang: en
 slug: connect-a-laravel-app
 order: 20
@@ -98,16 +98,18 @@ After the next deploy, the box says when the app last reported, and with which c
 
 If somebody has seen the secret who shouldn't have, click on **Create a new secret**. The old one stops working at once, so put the new one into the `.env` file right away.
 
-## Disconnect the project
+## Remove the project from Nera Pro
 
 You can take the project out of Nera Pro at any time. Your app goes on showing its pages, because the files stay in your repository.
 
 One thing is lost, however: **changes that are saved but not published**, also those of other people in your team. You only see your own on the project page, so ask the others first whether they still have something to publish.
 
-1. At the very bottom of the project page, click on **Disconnect this project**. Only an owner of the team sees this button. If it isn't there, ask the person who connected the repository.
-2. Read what the window says, and click on **Disconnect**.
+1. At the end of the project page, click on **Remove from Nera Pro**. Only an owner of the team sees this button. If it isn't there, ask the person who connected the repository.
+2. Read what the window says, and click on **Remove**.
 
-You are then back under **Your sites**, with the message **Disconnected** and the name of the repository. If it adds that GitLab did not let Nera Pro remove its webhook, delete the webhook in the GitLab project under **Settings**, **Webhooks**.
+You are then back under **Your sites**, with the message **Removed … from Nera Pro. Its files are unchanged.** If it says **GitLab did not let Nera Pro remove its webhook** instead, delete the webhook in the GitLab project under **Settings**, **Webhooks**.
+
+Below the button you also find **Delete project**, but without a button of its own: Nera Pro did not put your app online, so it can't take it offline either.
 
 ## What is left to do at GitHub or GitLab
 

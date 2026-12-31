@@ -9,7 +9,7 @@ order: 20
 
 Sie haben in Nera Pro eine Webseite angelegt und dabei **Only create the repository** (Nur das Repository anlegen) gewählt. Seitdem konnten Sie in Ruhe daran arbeiten, denn unter **Your sites** (Ihre Webseiten) steht bei ihr **Not online yet** (noch nicht online): Außer den Dateien auf GitHub gibt es nichts zu sehen. Jetzt ist sie fertig, und Besucher:innen sollen sie finden können.
 
-Dafür genügen ein Klick und etwa zwei Minuten. Etwas mehr Überlegung verdient die Frage, wo Ihre Webseite zu Hause sein soll, denn Nera Pro hat keine Schaltfläche, mit der sie später umzieht oder wieder offline geht.
+Dafür genügen ein Klick und etwa zwei Minuten. Etwas mehr Überlegung verdient die Frage, wo Ihre Webseite zu Hause sein soll, denn Nera Pro hat keine Schaltfläche, mit der sie später umzieht. Sie können aber [das Projekt löschen](/de/account/plan-and-billing.html#remove-a-website): Hat Nera Pro die Webseite veröffentlicht, nimmt es sie dann wieder offline.
 
 Steht bei Ihrer Webseite schon **Published** (Veröffentlicht)? Dann brauchen Sie diese Anleitung nicht. Wie Ihre Änderungen online gehen, ist in [Eine Seite bearbeiten und veröffentlichen](/de/content/edit-and-publish.html) beschrieben.
 

@@ -79,7 +79,7 @@ When you are ready, click on **Edit pages** on your site and then on **Publish t
 
 ## If it stops
 
-If something gets stuck, a red box says what happened, and the button below it leads you on. You don't have to start from the beginning: what is already done stays, and Nera Pro never deletes anything.
+If something gets stuck, a red box says what happened, and the button below it leads you on. You don't have to start from the beginning: what is already done stays, and Nera Pro deletes none of it.
 
 | The message says | What to do |
 |---|---|

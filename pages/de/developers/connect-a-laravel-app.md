@@ -1,7 +1,7 @@
 ---
 layout: pages/default.pug
 title: Eine Laravel-App verbinden
-description: Für Entwickler:innen. Wie Sie das Repository einer Laravel-App mit Nera Pro verbinden, den Branch für die Änderungen wählen, zeigen, was live ist, und die Verbindung wieder trennen.
+description: Für Entwickler:innen. Wie Sie das Repository einer Laravel-App mit Nera Pro verbinden, den Branch für die Änderungen wählen, zeigen, was live ist, und das Projekt wieder entfernen.
 lang: de
 slug: connect-a-laravel-app
 order: 20
@@ -98,16 +98,18 @@ Nach dem nächsten Deploy steht in dem Kasten, wann sich die App zuletzt gemelde
 
 Falls jemand Unbefugtes das Passwort gesehen hat, klicken Sie auf **Create a new secret** (Ein neues Geheimnis anlegen). Das alte gilt sofort nicht mehr, tragen Sie das neue also gleich in die Datei `.env` ein.
 
-## Die Verbindung trennen
+## Das Projekt aus Nera Pro entfernen
 
 Sie können das Projekt jederzeit aus Nera Pro herausnehmen. Ihre App zeigt ihre Seiten weiter an, denn die Dateien bleiben in Ihrem Repository.
 
 Eines geht allerdings verloren: **Änderungen, die gespeichert, aber nicht veröffentlicht sind**, auch die von anderen in Ihrem Team. Auf der Projektseite sehen Sie nur Ihre eigenen. Fragen Sie deshalb vorher die anderen, ob sie noch etwas veröffentlichen möchten.
 
-1. Klicken Sie ganz unten auf der Projektseite auf **Disconnect this project** (Dieses Projekt trennen). Diese Schaltfläche sieht nur, wer im Team die Rolle **Owner** (Inhaber:in) hat. Fehlt sie bei Ihnen, fragen Sie die Person, die das Repository verbunden hat.
-2. Lesen Sie, was in dem Fenster steht, und klicken Sie auf **Disconnect** (Trennen).
+1. Klicken Sie am Ende der Projektseite auf **Remove from Nera Pro** (Aus Nera Pro entfernen). Diese Schaltfläche sieht nur, wer im Team die Rolle **Owner** (Inhaber:in) hat. Fehlt sie bei Ihnen, fragen Sie die Person, die das Repository verbunden hat.
+2. Lesen Sie, was in dem Fenster steht, und klicken Sie auf **Remove** (Entfernen).
 
-Danach sind Sie wieder unter **Your sites** und sehen die Meldung **Disconnected** (Getrennt) mit dem Namen des Repositorys. Steht dort außerdem, dass GitLab Nera Pro seinen Webhook nicht entfernen ließ, löschen Sie den Webhook im GitLab-Projekt unter **Settings**, **Webhooks**.
+Danach sind Sie wieder unter **Your sites** und sehen die Meldung **Removed … from Nera Pro. Its files are unchanged.** (… wurde aus Nera Pro entfernt. Die Dateien sind unverändert.) Steht dort stattdessen **GitLab did not let Nera Pro remove its webhook** (GitLab ließ Nera Pro seinen Webhook nicht entfernen), löschen Sie den Webhook im GitLab-Projekt unter **Settings**, **Webhooks**.
+
+Unter der Schaltfläche finden Sie auch **Delete project** (Projekt löschen), aber ohne eigene Schaltfläche: Nera Pro hat Ihre App nicht online gestellt und kann sie deshalb auch nicht offline nehmen.
 
 ## Was auf GitHub oder GitLab noch zu tun ist
 
