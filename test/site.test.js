@@ -22,6 +22,7 @@ const LANGUAGES = ['en', 'de']
 const LINKED_FROM_NERA_PRO = [
     'index.html',
     'content/edit-and-publish.html',
+    'content/save-and-publish-later.html',
     'content/create-a-page.html',
     'content/images-and-files.html',
     'content/when-a-build-fails.html',
@@ -143,6 +144,12 @@ describe('the help site', () => {
         const page = $(readPublic(site, `${folder}content/when-a-build-fails.html`))
         expect(page('h2').first().attr('id')).toBe('nothing-was-published')
         expect(page('[id=nothing-was-published]')).toHaveLength(1)
+    })
+
+    it.each(['', 'de/'])('keeps the section a saved change of a changed page links to in %scontent/save-and-publish-later.html', (folder) => {
+        const page = $(readPublic(site, `${folder}content/save-and-publish-later.html`))
+        expect(page('h2[id=page-changed-since]')).toHaveLength(1)
+        expect(page('[id=page-changed-since]')).toHaveLength(1)
     })
 
     it.each(['', 'de/'])('keeps the section a rejected GitLab token links to in %ssetup/connect-a-site.html', (folder) => {
