@@ -54,7 +54,7 @@ Wenn Sie die Übersetzung doch nicht möchten, klicken Sie oben in der Spalte au
 
 ## Alle Sprachen auf einmal veröffentlichen
 
-Klicken Sie auf **Publish** (Veröffentlichen). Nera Pro veröffentlicht alle Sprachen mit Änderungen zusammen, **auch die ausgeblendeten**. Sprachen ohne Änderungen bleiben, wie sie sind. Wenn Sie eine davon noch nicht veröffentlichen möchten, machen Sie ihre Änderungen vorher rückgängig. Und wenn Sie insgesamt noch nicht fertig sind, bewahrt **Save** (Speichern) Ihre Änderungen in allen Sprachen in Nera Pro auf, ohne sie zu veröffentlichen. Wie im Editor wird nichts gespeichert, wenn die Prüfung ein Problem findet oder solange auf der Seite eine Datei aus **Upload file** (Datei hochladen) wartet.
+Klicken Sie auf **Publish** (Veröffentlichen). Nera Pro veröffentlicht alle Sprachen mit Änderungen zusammen, **auch die ausgeblendeten**. Sprachen ohne Änderungen bleiben, wie sie sind. Wenn Sie eine davon noch nicht veröffentlichen möchten, machen Sie ihre Änderungen vorher rückgängig. Und wenn Sie insgesamt noch nicht fertig sind, bewahrt **Save** (Speichern) Ihre Änderungen in allen Sprachen in Nera Pro auf, ohne sie zu veröffentlichen. Wie im Editor wird nichts gespeichert, wenn die Prüfung ein Problem findet oder solange auf der Seite eine Datei aus **Upload file** (Datei hochladen) wartet. Wo Sie die gespeicherten Sprachen wiederfinden und wie Sie sie zusammen veröffentlichen, steht in [Jetzt speichern, später veröffentlichen](/de/content/save-and-publish-later.html).
 
 Der Kasten über den Spalten zeigt, wie weit es ist, so wie nach jedem [Veröffentlichen](/de/content/edit-and-publish.html). Steht dort **Your change is live** (Ihre Änderung ist online), sind alle geänderten Sprachen online.
 

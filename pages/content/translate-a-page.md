@@ -54,7 +54,7 @@ If you decide against the translation, click on **Discard** at the top of the co
 
 ## Publish all languages at once
 
-Click on **Publish**. Nera Pro publishes all languages with changes together, **including the hidden ones**. Languages without changes stay as they are. If you don't want to publish one of them yet, undo its changes first. And if you are not finished at all, **Save** keeps your changes in all languages in Nera Pro without publishing them. Just as in the editor, nothing is saved if the check finds a problem or while a file from **Upload file** is waiting on the page.
+Click on **Publish**. Nera Pro publishes all languages with changes together, **including the hidden ones**. Languages without changes stay as they are. If you don't want to publish one of them yet, undo its changes first. And if you are not finished at all, **Save** keeps your changes in all languages in Nera Pro without publishing them. Just as in the editor, nothing is saved if the check finds a problem or while a file from **Upload file** is waiting on the page. Where you find the saved languages again, and how to publish them together, is described in [Save now, publish later](/content/save-and-publish-later.html).
 
 The box above the columns shows how far it is, just as after every [publish](/content/edit-and-publish.html). When it says **Your change is live**, all changed languages are online.
 

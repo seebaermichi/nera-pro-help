@@ -67,7 +67,7 @@ Das gilt sofort, und die Webseite wird dafür nicht noch einmal gebaut. Soll die
 
 Netlify rechnet in **Credits**. Der kostenlose Tarif enthält 300 im Monat, und jedes Mal, wenn Ihre Webseite veröffentlicht wird, sind 15 davon verbraucht, egal wie klein die Änderung ist. Auch Ihre Besucher:innen verbrauchen Credits, und je mehr Bilder sie laden, desto mehr sind es. Sind die Credits des kostenlosen Tarifs aufgebraucht, hält Netlify alle Webseiten Ihres Netlify-Teams an, bis dort der nächste Monat beginnt, und niemand kann sie öffnen.
 
-Deshalb lohnt es sich, Änderungen zu sammeln: Nehmen Sie im Editor **Save** (Speichern) und stellen Sie danach mit **Publish all** alles auf einmal online. Das zählt als eine Veröffentlichung.
+Deshalb lohnt es sich, [Änderungen zu sammeln](/de/content/save-and-publish-later.html): Nehmen Sie im Editor **Save** (Speichern) und stellen Sie danach mit **Publish all** alles auf einmal online. Das zählt als eine Veröffentlichung.
 
 <h2 id="another-platform">Auf einer anderen Plattform veröffentlichen</h2>
 

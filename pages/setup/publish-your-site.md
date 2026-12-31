@@ -67,7 +67,7 @@ This works right away, and the site isn't built again for it. If you want to mak
 
 Netlify counts in **credits**. The free plan includes 300 a month, and each time your site is published, 15 of them are used, no matter how small the change is. Your visitors use credits as well, and the more pictures they load, the more it is. If the credits of the free plan run out, Netlify pauses all the websites of your Netlify team until its next month begins, and nobody can open them.
 
-That is why it is worth collecting changes: use **Save** in the editor, and then put everything online at once with **Publish all**. This counts as one publish.
+That is why it is worth [collecting changes](/content/save-and-publish-later.html): use **Save** in the editor, and then put everything online at once with **Publish all**. This counts as one publish.
 
 <h2 id="another-platform">Publish on another platform</h2>
 

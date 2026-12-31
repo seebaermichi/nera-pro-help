@@ -47,7 +47,7 @@ Die übrigen Felder können leer bleiben. Vielleicht heißen sie auf Ihrer Webse
 
 Wenn Sie mit der Seite zufrieden sind, klicken Sie auf **Publish** (Veröffentlichen). Nera Pro legt die Seite dann an und stellt sie online. Bei einer kleinen Webseite dauert das etwa eine Minute. Die Schritte, die Sie dabei sehen, sind dieselben wie in [Eine Seite bearbeiten und veröffentlichen](/de/content/edit-and-publish.html).
 
-Sind Sie noch nicht fertig, klicken Sie stattdessen auf **Save** (Speichern). Nera Pro bewahrt die Seite dann für Sie auf, und nur Sie sehen sie. Sie finden sie auf der Seite Ihrer Webseite unter **Not published yet** (Noch nicht veröffentlicht) wieder. Wie **Publish** prüft auch **Save** zuerst die Webseite, und es geht nicht, solange auf der Seite eine Datei aus **Upload file** (Datei hochladen) wartet. Verlassen Sie den Editor ohne beides, wird die Seite nicht angelegt, und Ihr Text ist verloren – Nera Pro fragt Sie aber vorher.
+Sind Sie noch nicht fertig, klicken Sie stattdessen auf **Save** (Speichern). Nera Pro bewahrt die Seite dann für Sie auf, und nur Sie sehen sie. Sie finden sie auf der Seite Ihrer Webseite unter **Not published yet** (Noch nicht veröffentlicht) wieder, und wie es von dort weitergeht, steht in [Jetzt speichern, später veröffentlichen](/de/content/save-and-publish-later.html). Wie **Publish** prüft auch **Save** zuerst die Webseite, und es geht nicht, solange auf der Seite eine Datei aus **Upload file** (Datei hochladen) wartet. Verlassen Sie den Editor ohne beides, wird die Seite nicht angelegt, und Ihr Text ist verloren – Nera Pro fragt Sie aber vorher.
 
 ## Die Seite auf Ihrer Webseite finden
 

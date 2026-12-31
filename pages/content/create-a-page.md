@@ -47,7 +47,7 @@ You can leave the other fields empty. On your site they may also have different 
 
 When you are happy with the page, click on **Publish**. Nera Pro then creates the page and puts it online, which takes about a minute on a small site. The steps you see are the same as in [Edit a page and publish it](/content/edit-and-publish.html).
 
-If you are not finished yet, click on **Save** instead. Nera Pro then keeps the page for you, and only you see it. You find it again on the page of your site under **Not published yet**. Like **Publish**, **Save** checks the site first, and it doesn't work while a file from **Upload file** is waiting on the page. If you leave the editor without doing either, the page is not created and your text is lost – but Nera Pro asks you first.
+If you are not finished yet, click on **Save** instead. Nera Pro then keeps the page for you, and only you see it. You find it again on the page of your site under **Not published yet**, and [Save now, publish later](/content/save-and-publish-later.html) describes how it goes on from there. Like **Publish**, **Save** checks the site first, and it doesn't work while a file from **Upload file** is waiting on the page. If you leave the editor without doing either, the page is not created and your text is lost – but Nera Pro asks you first.
 
 ## Find it on your website
 
