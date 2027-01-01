@@ -25,7 +25,7 @@ Die Oberfläche von Nera Pro ist auf Englisch. Deshalb stehen die Namen der Scha
 Der Editor besteht aus zwei Teilen:
 
 - **Der Text** steht im großen Feld. Für die Formatierung sorgen darin ein paar Zeichen: Eine Zeile, die mit `##` beginnt, wird zur Überschrift, eine Zeile, die mit `-` beginnt, zum Eintrag einer Liste. Merken müssen Sie sich das nicht, denn die Schaltflächen über dem Text schreiben die Zeichen für Sie. Es gibt sie für Überschriften, Fett, Kursiv, Links, Listen und [Bilder](/de/content/images-and-files.html).
-- **Page settings** (Seiteneinstellungen) enthalten alles andere, zum Beispiel den Titel und die Beschreibung für Suchmaschinen. Sie stehen neben dem Text, auf einem schmalen Bildschirm darunter. Welche Einstellungen es gibt, hängt davon ab, wie Ihre Webseite gebaut ist.
+- **Page settings** (Seiteneinstellungen) enthalten alles andere, zum Beispiel den Titel und die Beschreibung für Suchmaschinen. Sie stehen neben dem Text, auf einem schmalen Bildschirm darunter. Welche Einstellungen es gibt, hängt davon ab, wie Ihre Webseite gebaut ist. Wie Sie sie ausfüllen, steht in [Die Seiteneinstellungen ausfüllen](/de/content/page-settings.html).
 
 Überschriften, Links und HTML heben sich vom übrigen Text ab, damit Sie auf einen Blick sehen, was zur Formatierung gehört. Vielleicht haben Sie schon einmal eine Adresse in drei Zeilen eingegeben, und auf Ihrer Webseite stand sie dann in einer einzigen. Deshalb zeigt Ihnen das Zeichen **↵**, wo eine Zeile auch auf Ihrer Webseite wirklich endet. Fehlt es, tippen Sie am Ende der Zeile zwei Leerzeichen, und es erscheint. Um das Zeichen selbst müssen Sie sich nicht kümmern, denn es ist nur eine Hilfe für Sie, und Ihre Besucher:innen sehen es nie.
 

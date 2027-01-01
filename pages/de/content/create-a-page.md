@@ -41,7 +41,7 @@ Bei einem Blogbeitrag lohnt es sich, diese drei Felder auszufüllen:
 - **Published on** (Veröffentlicht am): das Datum, das beim Beitrag steht.
 - **Tags** (Schlagwörter): die Themen des Beitrags. Tippen Sie ein Wort ein und klicken Sie auf **Add** (Hinzufügen).
 
-Die übrigen Felder können leer bleiben. Vielleicht heißen sie auf Ihrer Webseite auch anders. Wenn Sie wissen möchten, wie ein Feld gedacht ist, hilft ein Blick in eine fertige Seite aus demselben Ordner.
+Die übrigen Felder können leer bleiben. Vielleicht heißen sie auf Ihrer Webseite auch anders. Wenn Sie wissen möchten, wie ein Feld gedacht ist, hilft ein Blick in eine fertige Seite aus demselben Ordner. Wie die verschiedenen Arten von Feldern funktionieren, zum Beispiel eine Liste mit mehreren Einträgen, steht in [Die Seiteneinstellungen ausfüllen](/de/content/page-settings.html).
 
 ## Die Seite veröffentlichen
 

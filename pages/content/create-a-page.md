@@ -41,7 +41,7 @@ For a blog post, these three are worth filling in:
 - **Published on:** the date shown with the post.
 - **Tags:** the topics of the post. Type a word and click on **Add**.
 
-You can leave the other fields empty. On your site they may also have different names. If you want to know how a field is meant to be used, it helps to open a finished page from the same folder.
+You can leave the other fields empty. On your site they may also have different names. If you want to know how a field is meant to be used, it helps to open a finished page from the same folder. How the different kinds of fields work, for example a list with several entries, is described in [Fill in the page settings](/content/page-settings.html).
 
 ## Publish it
 
