@@ -22,6 +22,7 @@ const LANGUAGES = ['en', 'de']
 const LINKED_FROM_NERA_PRO = [
     'index.html',
     'content/edit-and-publish.html',
+    'content/page-settings.html',
     'content/save-and-publish-later.html',
     'content/create-a-page.html',
     'content/images-and-files.html',
