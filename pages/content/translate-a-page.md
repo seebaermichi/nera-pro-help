@@ -1,15 +1,38 @@
 ---
 layout: pages/default.pug
 title: Translate a page
-description: How to work on a page and its translations side by side, and publish all changed languages at once.
+description: How to switch between the languages of a page, read one while you write another, and change several side by side.
 lang: en
 slug: translate-a-page
 order: 60
 ---
 
-You change a sentence on the English page, and the German one should say the same. So that you don't have to jump back and forth between two pages, Nera Pro can show you a page and all its translations next to each other.
+You change a sentence on the English page, and the German one should say the same. So that you don't have to jump back and forth between two pages, Nera Pro can show you the languages next to each other: one to read while you write, or all of them to change.
 
 You write the translations yourself, because Nera Pro does not translate for you. Your site also needs to have at least two languages already. Adding the first translation to a site is a job for the person who built it.
+
+## Switch to another language
+
+When you open a page in the [editor](/content/edit-and-publish.html), there is a button for each language at the top, for example **EN**, **DE** and **ES**. The main language of your site comes first, and the filled button is the language you are in. Click on another one to open the page in that language. On a phone, and on a site with many languages, there is a single button instead, which opens a list of them.
+
+If there is a **+** in front of a language, the page doesn't exist in it yet. A click then opens **Side by side**, where you can create the translation.
+
+If you have changed something and not saved it, Nera Pro asks **Leave without publishing?** before it switches. Click on **Keep editing** and then on **Save** if you want to keep your change.
+
+## Read one language while you write another
+
+Perhaps you are working on the German page and only want to look up what the English one says. That is what **Compare with** is for, on the left above the text. It is off at first.
+
+1. Turn on the switch **Compare with**.
+2. In the list next to it, choose the language you want to read.
+
+![The editor with the German page "Wer wir sind": Compare with is turned on and set to EN. The English text is on the left, marked "read only", and the German text to write in is on the right](/images/compare-with.png)
+
+The text of the other language is now on the left of yours, marked **read only**: you can't change it there, so nothing can happen to it. It is the published text, so a change you have only saved in that language is not in it yet. In the **Page settings**, you see what the other language says above each field. On a phone, the other text is hidden at first. **Show EN text** opens it, and **Hide EN text** closes it again.
+
+If you notice a mistake in the other language, click on **Edit EN** above its text. That opens the English page in the editor.
+
+**Compare with or Side by side?** If you only write in one language and want to read another, **Compare with** is enough. If you want to change several languages and publish them together, **Side by side** is the better choice.
 
 ## Open the languages side by side
 
@@ -62,7 +85,7 @@ Each language has its own history. So if you want to take something back, [undo 
 
 ## On a phone
 
-On a phone there is only room for one language at a time. You choose it with the tabs, such as **EN** and **DE**. With the list next to them, for example **vs. EN**, you choose the language you translate from. Its published wording is above each field, and **Show EN text** opens its text. You can read it there, but not change it.
+On a phone, **Side by side** only has room for one language at a time. You choose it with the tabs, such as **EN** and **DE**. With the list next to them, for example **vs. EN**, you choose the language you translate from. Its published wording is above each field, and **Show EN text** opens its text. You can read it there, but not change it.
 
 ## If it does not work
 

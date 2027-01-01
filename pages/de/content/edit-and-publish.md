@@ -18,6 +18,32 @@ Die Oberfläche von Nera Pro ist auf Englisch. Deshalb stehen die Namen der Scha
 1. Klicken Sie unter **Your sites** (Ihre Webseiten) bei Ihrer Webseite auf **Edit pages** (Seiten bearbeiten).
 2. Wählen Sie die Seite in der Liste aus. Wenn die Liste lang ist, tippen Sie ein Wort in das Suchfeld darüber. Nera Pro durchsucht dann nicht nur die Titel und Dateinamen, sondern auch den Text der Seiten.
 
+### Die Seiten als Baum oder als Liste ansehen
+
+Über den Seiten wählen Sie zwischen zwei Ansichten:
+
+- **Tree** (Baum) sehen Sie zuerst. Die Seiten liegen dort in ihren Ordnern, und ein Klick auf einen Ordner öffnet oder schließt ihn. Bei einer Webseite mit vielen Seiten können die Ordner am Anfang geschlossen sein.
+- **List** (Liste) zeigt alle Seiten untereinander. Mit dem Feld neben der Suche sortieren Sie sie: nach **Path** (Pfad, also Ordner und Dateiname), **Title A–Z** (Titel), **Slug A–Z** (Dateiname) oder **Newest first** (Neueste zuerst). Bei **Slug A–Z** zählt nur der Dateiname, deshalb stehen die Übersetzungen einer Seite meistens direkt untereinander. Bei **Newest first** kommen Seiten ohne Datum zuletzt.
+
+Solange ein Wort im Suchfeld steht, sehen Sie immer eine Liste, auch wenn Sie **Tree** gewählt haben.
+
+### Was die Schilder neben einer Seite bedeuten
+
+Neben manchen Seiten steht ein kleines Schild. Die meisten sehen beunruhigender aus, als sie sind, denn sie sagen Ihnen nur, was für eine Seite das ist.
+
+![Die Seitenliste als Baum. Neben den Dateinamen stehen die Schilder 404, DRAFT in Bernstein, NO OWN PAGE und STACK, und jede Seite hat ein Schild mit ihrer Sprache, EN oder DE](/images/page-list.png)
+
+| Schild | Was es bedeutet | Kann man sie online öffnen? |
+|---|---|---|
+| **DRAFT** (Entwurf) | Die Seite ist in ihren Einstellungen als Entwurf markiert. | **Ja.** Das Schild versteckt sie nicht. |
+| **NO OWN PAGE** (keine eigene Seite) | Die Seite hat keine eigene Adresse. Ihr Text ist für eine Liste gedacht oder für eine andere Seite, die ihn einbindet. | Nein |
+| **STACK** (Baustein) | Ein Baustein, aus dem andere Seiten gebaut werden. | Meistens nicht |
+| **404** | Die Seite, die Besucher:innen sehen, wenn sie eine Adresse öffnen, die es nicht gibt. Ein Fehler ist das nicht. | Ja, und eine falsche Adresse führt dorthin |
+| **EN**, **DE** und so weiter | Die Sprache der Seite. Sie sehen das Schild, wenn Ihre Webseite mehr als eine hat. | Spielt keine Rolle |
+| **SAVED** (gespeichert) | Sie haben eine Änderung gespeichert, die [noch nicht veröffentlicht](/de/content/save-and-publish-later.html) ist. | Ihre Änderung ist noch nicht online |
+
+Seien Sie bitte vorsichtig mit **DRAFT**: Ist eine solche Seite einmal veröffentlicht, können alle sie lesen, die ihre Adresse haben, und sie kann auch in einer Suche auftauchen. Wenn einen Text noch niemand sehen soll, klicken Sie also nicht auf **Publish**, sondern auf **Save** (Speichern).
+
 ## Die Seite ändern
 
 ![Der Editor mit der Seite „About“: links der Text, rechts die Seiteneinstellungen, oben neben den Schaltflächen „Save“ und „Publish“ der Hinweis „Unsaved changes“](/images/edit-page-editor.png)
@@ -57,6 +83,7 @@ Manchmal steht am Ende etwas anderes im Kasten, zum Beispiel **Your change is sa
 ## Gut zu wissen
 
 - **Kann ich speichern, ohne zu veröffentlichen?** Ja, mit **Save** (Speichern) neben **Publish**. Nera Pro bewahrt Ihre Änderung dann auf, aber nur Sie sehen sie. Sie finden sie auf der Seite Ihrer Webseite unter **Not published yet** (Noch nicht veröffentlicht) wieder, und mit **Publish all** (Alles veröffentlichen) stellen Sie alles, was Sie gespeichert haben, auf einmal online. Zwei Dinge können **Save** im Weg stehen: Findet die Prüfung ein Problem, wird nichts gespeichert, genau wie bei **Publish**. Und eine Datei, die Sie auf der Seite mit **Upload file** (Datei hochladen) hinzugefügt haben, geht nur mit **Publish** online. Veröffentlichen Sie die Seite dann, oder entfernen Sie die Datei, bevor Sie speichern. Wie Sie Ihre gespeicherten Änderungen ansehen und was Sie tun, wenn jemand anderes die Seite inzwischen ändert, steht in [Jetzt speichern, später veröffentlichen](/de/content/save-and-publish-later.html).
+- **Gibt es Tastenkürzel?** Ja, vier. Halten Sie auf einem Mac Cmd gedrückt, auf anderen Computern Strg, und tippen Sie einen Buchstaben: **S** speichert wie die Schaltfläche **Save**, ohne zu veröffentlichen. Im Text macht **B** die markierten Wörter fett, **I** macht sie kursiv, und **K** macht einen Link daraus, in den Sie nur noch die Adresse eintragen. Haben Sie eine Seite und ihre Übersetzungen [nebeneinander](/de/content/translate-a-page.html) geöffnet, funktioniert nur **S**.
 - **Was passiert, wenn ich eine Seite verlasse, ohne zu speichern?** Nera Pro fragt nach: **Leave without publishing?** (Verlassen, ohne zu veröffentlichen?) Mit **Keep editing** (Weiter bearbeiten) bleiben Sie auf der Seite, mit **Discard and leave** (Verwerfen und verlassen) sind Ihre Änderungen weg.
 - **Was passiert, wenn die Prüfung ein Problem findet?** Dann wird nichts veröffentlicht, und Ihre Webseite bleibt, wie sie ist. Nera Pro sagt Ihnen, was nicht stimmt, und Ihr Text steht weiterhin im Editor. Wie es dann weitergeht, lesen Sie in [Wenn etwas beim Veröffentlichen schiefgeht](/de/content/when-a-build-fails.html).
 - **Wo finde ich meine Webseite?** Die Adresse steht über der Seitenliste, direkt unter dem Namen der Webseite.

@@ -1,15 +1,38 @@
 ---
 layout: pages/default.pug
 title: Eine Seite übersetzen
-description: Wie Sie eine Seite und ihre Übersetzungen nebeneinander bearbeiten und alle geänderten Sprachen auf einmal veröffentlichen.
+description: Wie Sie zwischen den Sprachen einer Seite wechseln, eine lesen, während Sie eine andere schreiben, und mehrere nebeneinander ändern.
 lang: de
 slug: translate-a-page
 order: 60
 ---
 
-Sie ändern einen Satz auf der deutschen Seite, und auf der englischen soll danach dasselbe stehen. Damit Sie dafür nicht zwischen zwei Seiten hin und her springen müssen, zeigt Ihnen Nera Pro eine Seite und alle ihre Übersetzungen nebeneinander.
+Sie ändern einen Satz auf der deutschen Seite, und auf der englischen soll danach dasselbe stehen. Damit Sie dafür nicht zwischen zwei Seiten hin und her springen müssen, zeigt Ihnen Nera Pro die Sprachen nebeneinander: eine zum Lesen, während Sie schreiben, oder alle zum Ändern.
 
 Die Übersetzungen schreiben Sie selbst, denn Nera Pro übersetzt nicht für Sie. Außerdem muss Ihre Webseite schon mindestens zwei Sprachen haben. Die allererste Übersetzung legt die Person an, die die Webseite gebaut hat.
+
+## Zu einer anderen Sprache wechseln
+
+Wenn Sie eine Seite im [Editor](/de/content/edit-and-publish.html) öffnen, steht oben für jede Sprache eine Schaltfläche, zum Beispiel **EN**, **DE** und **ES**. Die Hauptsprache Ihrer Webseite kommt zuerst, und die ausgefüllte Schaltfläche ist die Sprache, in der Sie gerade sind. Klicken Sie auf eine andere, um die Seite in dieser Sprache zu öffnen. Auf dem Smartphone und bei einer Webseite mit vielen Sprachen gibt es stattdessen eine einzige Schaltfläche, die eine Liste der Sprachen öffnet.
+
+Steht vor einer Sprache ein **+**, gibt es die Seite darin noch nicht. Ein Klick öffnet dann **Side by side** (nebeneinander), und dort können Sie die Übersetzung anlegen.
+
+Haben Sie etwas geändert und nicht gespeichert, fragt Nera Pro vor dem Wechsel **Leave without publishing?** (Verlassen, ohne zu veröffentlichen?) Klicken Sie auf **Keep editing** (Weiter bearbeiten) und dann auf **Save** (Speichern), wenn Sie Ihre Änderung behalten möchten.
+
+## Eine Sprache lesen, während Sie eine andere schreiben
+
+Vielleicht arbeiten Sie gerade an der deutschen Seite und wollen nur nachsehen, was auf der englischen steht. Dafür gibt es links über dem Text **Compare with** (Vergleichen mit). Am Anfang ist es ausgeschaltet.
+
+1. Schalten Sie **Compare with** ein.
+2. Wählen Sie in der Liste daneben die Sprache, die Sie lesen möchten.
+
+![Der Editor mit der deutschen Seite „Wer wir sind“: Compare with ist eingeschaltet und steht auf EN. Links ist der englische Text mit dem Hinweis „read only“, rechts der deutsche Text zum Bearbeiten](/images/compare-with.png)
+
+Der Text der anderen Sprache steht nun links neben Ihrem, mit dem Hinweis **read only** (nur lesen): Ändern können Sie ihn dort nicht, also kann ihm auch nichts passieren. Es ist der veröffentlichte Text. Eine Änderung, die Sie in dieser Sprache nur gespeichert haben, steht deshalb noch nicht darin. In den **Page settings** (Seiteneinstellungen) sehen Sie über jedem Feld, was in der anderen Sprache steht. Auf dem Smartphone ist der andere Text zuerst verborgen. **Show EN text** (EN-Text zeigen) öffnet ihn, und **Hide EN text** (EN-Text verbergen) schließt ihn wieder.
+
+Fällt Ihnen in der anderen Sprache ein Fehler auf, klicken Sie über ihrem Text auf **Edit EN** (EN bearbeiten). Dann öffnet sich die englische Seite im Editor.
+
+**Compare with oder Side by side?** Wenn Sie nur in einer Sprache schreiben und eine andere dabei lesen möchten, genügt **Compare with**. Wenn Sie mehrere Sprachen ändern und zusammen veröffentlichen möchten, ist **Side by side** die bessere Wahl.
 
 ## Die Sprachen nebeneinander öffnen
 
@@ -62,7 +85,7 @@ Jede Sprache hat ihren eigenen Verlauf. Wenn Sie etwas zurücknehmen möchten, [
 
 ## Auf dem Smartphone
 
-Auf dem Smartphone ist immer nur für eine Sprache Platz. Sie wählen sie über die Reiter, zum Beispiel **EN** und **DE**. Mit der Liste daneben, zum Beispiel **vs. EN** (verglichen mit EN), wählen Sie die Sprache, aus der Sie übersetzen. Ihr veröffentlichter Wortlaut steht dann über jedem Feld, und **Show EN text** (EN-Text zeigen) öffnet ihren Text. Lesen können Sie ihn dort, ändern aber nicht.
+Auf dem Smartphone ist in **Side by side** immer nur für eine Sprache Platz. Sie wählen sie über die Reiter, zum Beispiel **EN** und **DE**. Mit der Liste daneben, zum Beispiel **vs. EN** (verglichen mit EN), wählen Sie die Sprache, aus der Sie übersetzen. Ihr veröffentlichter Wortlaut steht dann über jedem Feld, und **Show EN text** (EN-Text zeigen) öffnet ihren Text. Lesen können Sie ihn dort, ändern aber nicht.
 
 ## Wenn es nicht klappt
 
